@@ -21,6 +21,7 @@ const PACKING = [
       { id: 'esim', label: 'eSIM 구매 (출발 1주 전)' },
       { id: 'vjw', label: 'Visit Japan Web 등록 · QR 캡처 (출발 3일 전)', guide: '#g-vjw' },
       { id: 'stay-mail', label: '숙소 출입문 비밀번호 수신 확인 (출발 2일 전, 예약자)' },
+      { id: 'flight-check', label: '오는 편 편명 · 시간 확인 (12.31, 예약 메일)' },
       { id: 'checkin', label: '온라인 체크인 (출발 하루 전, 항공사 앱)' },
     ],
   },
@@ -67,7 +68,6 @@ const TEMPOZAN_MAP = 'https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%
 const FERRIS_MAP = 'https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E4%BF%9D%E5%B1%B1%E5%A4%A7%E8%A6%B3%E8%A6%A7%E8%BB%8A';
 const KUROFUNE_MAP = 'https://maps.app.goo.gl/PuFcE52hLrw4FQUUA';
 const LEMON_MAP = 'https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%AE%BF%E7%84%BC%E8%82%89+%E7%89%9B%E3%81%9F%E3%82%93%E3%81%AE%E6%AA%B8%E6%AA%AC+%E5%A4%A7%E9%98%AA%E6%9C%AC%E5%BA%97';
-const TAKASHIMAYA_MAP = 'https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%98%AA%E3%82%BF%E3%82%AB%E3%82%B7%E3%83%9E%E3%83%A4';
 const TATEDACHI_MAP = 'https://www.google.com/maps/place/%EC%95%BC%ED%82%A4%ED%86%A0%EB%A6%AC+%EB%8B%A4%ED%85%8C%EB%8B%A4%EC%B9%98/data=!4m6!3m5!1s0x6000e783e98e0b29:0x6edb7e5f493ab96f!8m2!3d34.6663319!4d135.5049399!16s%2Fg%2F11s4rp39kw';
 const BEATCAFE_MAP = 'https://www.google.com/maps/place/BEAT+CAFE+MIXX/data=!4m6!3m5!1s0x6000e714bb2c4c11:0xbdabc7e616939ec0!8m2!3d34.6675741!4d135.502213!16s%2Fg%2F12qg6pp_y';
 const TAYUTAYU_MAP = 'https://www.google.com/maps/place/%EA%BC%AC%EC%B9%98%EA%B5%AC%EC%9D%B4+%EC%95%BC%ED%82%A4%EB%8F%88%EC%95%BC%ED%83%80%EC%9C%A0%ED%83%80%EC%9C%A0/data=!4m6!3m5!1s0x6000e76addf2768d:0x1c9d06f1f4b008ef!8m2!3d34.6668229!4d135.5043365!16s%2Fg%2F1tghd0lz';
@@ -75,7 +75,6 @@ const ARATA_MAP = 'https://www.google.com/maps/place/%EB%8F%88%EC%B9%B4%EC%B8%A0
 const SASHISU_MAP = 'https://www.google.com/maps/place/%EC%8A%A4%EC%8B%9C+%EC%82%AC%EC%B9%B4%EB%B0%94+%EC%82%AC%EC%8B%9C%EC%8A%A4+%EB%82%9C%EB%B0%94%EC%A0%90/data=!4m6!3m5!1s0x6000e791ae3ef6d5:0xf11e06ef59ef7ffe!8m2!3d34.6670162!4d135.5051444!16s%2Fg%2F11t582pdt2';
 const AJINOYA_MAP = 'https://www.google.com/maps/place/%EC%95%84%EC%A7%80%EB%85%B8%EC%95%BC+%EC%98%A4%EC%BD%94%EB%85%B8%EB%AF%B8%EC%95%BC%EB%81%BC/data=!4m6!3m5!1s0x6000e71370f515bd:0xbc2902b4000717ce!8m2!3d34.668065!4d135.500976!16s%2Fg%2F1w2ytsk3';
 const TOYOTEI_MAP = 'https://www.google.com/maps/search/?api=1&query=%E3%82%B0%E3%83%AA%E3%83%AB%E3%82%AD%E3%83%A3%E3%83%94%E3%82%BF%E3%83%AB%E6%9D%B1%E6%B4%8B%E4%BA%AD%20%E3%81%AA%E3%82%93%E3%81%B0%E5%BA%97';
-const MIZUNO_MAP = 'https://www.google.com/maps/search/?api=1&query=%E3%81%8A%E5%A5%BD%E3%81%BF%E7%84%BC%20%E7%BE%8E%E6%B4%A5%E3%81%AE%20%E9%81%93%E9%A0%93%E5%A0%80';
 const DARUMA_MAP = 'https://www.google.com/maps/search/?api=1&query=%E5%85%83%E7%A5%96%E4%B8%B2%E3%81%8B%E3%81%A4%20%E3%81%A0%E3%82%8B%E3%81%BE%20%E9%81%93%E9%A0%93%E5%A0%80%E5%BA%97';
 const JUHACHIBAN_MAP = 'https://www.google.com/maps/search/?api=1&query=%E3%81%9F%E3%81%93%E7%84%BC%E5%8D%81%E5%85%AB%E7%95%AA%20%E9%81%93%E9%A0%93%E5%A0%80%E5%BA%97';
 const TSURUTONTAN_MAP = 'https://www.google.com/maps/search/?api=1&query=%E3%81%A4%E3%82%8B%E3%81%A8%E3%82%93%E3%81%9F%E3%82%93%20%E5%AE%97%E5%8F%B3%E8%A1%9B%E9%96%80%E7%94%BA%E5%BA%97';
@@ -85,8 +84,9 @@ const UNOTAKE_MAP = 'https://www.google.com/maps/search/?api=1&query=%E3%81%8B%E
 const SASHISU = {
   title: '스시 · 스시 사카바 사시스 난바점',
   lines: [
-    '대중 스시 술집 · 우라난바 · 닛폰바시역 근처',
-    '영업시간 · 예약 · 연초 영업 미확인',
+    '대중 스시 술집 · 난바워크 지하상가 · 닛폰바시역 근처',
+    '평소 11:00 – 22:00 · 음식 주문 마감 21:00',
+    '01.02 11:00 – 20:00 단축 영업 (난바워크 연초 일정)',
   ],
   map: SASHISU_MAP,
 };
@@ -150,12 +150,11 @@ const DAYS = [
       { time: '12:00', title: '중식', kind: 'food', note: '', meal: 'lunch' },
       { time: '13:20', title: '닛폰바시역 출발', kind: 'move', note: '사카이스지선 → 주오선 (사카이스지혼마치 환승) · 약 25분 · 290엔', map: NIPPONBASHI_MAP, guide: KAIYUKAN_MOVE_GUIDE, pos: [34.6669, 135.5064] },
       { time: '13:45', title: '오사카코역 도착', kind: 'move', note: '가이유칸까지 도보 약 5분', map: OSAKAKO_MAP, guide: KAIYUKAN_MOVE_GUIDE, pos: [34.65348, 135.43379] },
-      { time: '14:00', title: '가이유칸 (오사카 수족관)', kind: 'sight', note: '10:00 – 20:00 · 성인 2,700엔 안팎 · 연초 영업 미확인', map: KAIYUKAN_MAP, guide: KAIYUKAN_GUIDE, pos: [34.65516, 135.42939] },
+      { time: '14:00', title: '가이유칸 (오사카 수족관)', kind: 'sight', note: '연초 영업 예상 (2026 실적 01.02 08:30 – 20:00 · 입장 마감 19:00) · 요금 날짜별 변동 · 날짜 지정 e티켓 권장', map: KAIYUKAN_MAP, guide: KAIYUKAN_GUIDE, pos: [34.65516, 135.42939] },
       { time: '16:30', title: '오사카코역 출발', kind: 'move', note: '주오선 → 사카이스지선 · 약 25분 · 290엔', map: OSAKAKO_MAP, guide: KAIYUKAN_MOVE_GUIDE, pos: [34.6537, 135.4341] },
       { time: '16:55', title: '닛폰바시역 도착', kind: 'move', note: '', map: NIPPONBASHI_MAP, guide: KAIYUKAN_MOVE_GUIDE, pos: [34.66712, 135.50668] },
       { time: '17:15', title: '숙소 체크인', kind: 'stay', note: 'BON 콘도 난바 니혼바시', map: STAY_MAP, guide: '#stay', pos: [34.66824, 135.5074] },
-      { time: '17:45', title: '오사카 다카시마야 백화점', kind: 'shop', note: '후보 · 난바역 · 숙소에서 도보 약 10분 · 01.02 영업시간 미확인', map: TAKASHIMAYA_MAP, pos: [34.6646, 135.50206] },
-      { time: '18:30', title: '근처 거리 구경', kind: 'sight', note: '후보' },
+      { time: '17:45', title: '근처 거리 구경', kind: 'sight', note: '후보' },
       { time: '저녁', title: '석식', kind: 'food', note: '', meal: 'dinner' },
       { time: '20:00', title: '도톤보리 · 거리 구경', kind: 'sight', note: '', map: DOTONBORI_MAP, pos: [34.66903, 135.50157] },
       { time: '21:00', title: '야식', kind: 'food', note: '', meal: 'night' },
@@ -179,10 +178,21 @@ const DAYS = [
         {
           title: '돈카츠 샤브샤브 · 아라타',
           lines: [
-            '닛폰바시역 근처 · 우라난바',
-            '영업시간 · 연초 영업 미확인',
+            '닛폰바시역 5번 출구 도보 1분 · 우라난바',
+            '평소 11:00 – 23:00 · 점심 16:00 까지 · 정기 휴무 없음',
+            '01.02 영업 미확인',
           ],
           map: ARATA_MAP,
+        },
+        {
+          title: '오코노미야키 · 아지노야 본점',
+          lines: [
+            '난바 1-7-16 2층 · 다카시마야와 도톤보리 사이',
+            '평소 11:00 – 22:00 · 월요일 휴무',
+            '줄 서는 가게',
+            '01.02 11:00 – 18:00 단축 영업 (공식 공지)',
+          ],
+          map: AJINOYA_MAP,
         },
         SASHISU,
       ],
@@ -205,29 +215,9 @@ const DAYS = [
           lines: [
             '난바 다이닝 메종 7층 · 다카시마야 건물',
             '11:00 – 23:00 · 주문 마감 22:00',
-            '연초 영업 미확인',
+            '01.02 영업 불확실 · 다카시마야 휴업 시 함께 휴무 가능 · 전화 06-6633-2110',
           ],
           map: TOYOTEI_MAP,
-        },
-        {
-          title: '오코노미야키 · 아지노야 본점',
-          lines: [
-            '난바 1-7-16 2층 · 다카시마야와 도톤보리 사이',
-            '11:00 – 22:00 · 월요일 휴무',
-            '줄 서는 가게',
-            '연초 영업 미확인',
-          ],
-          map: AJINOYA_MAP,
-        },
-        {
-          title: '오코노미야키 · 미즈노',
-          lines: [
-            '도톤보리',
-            '11:00 – 22:00 · 주문 마감 21:00',
-            '목요일 휴무 표기 있음 · 01.01 휴무',
-            '연초 영업 미확인',
-          ],
-          map: MIZUNO_MAP,
         },
       ],
       night: [
@@ -252,7 +242,6 @@ const DAYS = [
           ],
           map: TATEDACHI_MAP,
         },
-        SASHISU,
       ],
     },
     info: [
@@ -313,7 +302,7 @@ const DAYS = [
       { time: '15:15', title: '산넨자카 · 니넨자카', kind: 'sight', note: '내리막 도보', map: SANNENZAKA_MAP, pos: [34.99753, 135.78106] },
       { time: '16:00', title: '야사카 신사', kind: 'sight', note: '', map: GION_MAP, pos: [35.00360, 135.77826] },
       { time: '16:30', title: '기온 하나미코지', kind: 'sight', note: '메인 거리만 · 옆 골목은 출입 · 촬영 금지', map: HANAMIKOJI_MAP, pos: [35.0022, 135.7752] },
-      { time: '17:00', title: 'KUOE KYOTO 본점', kind: 'shop', note: '시계 매장 · 데라마치 산조 · 17:30 폐점일 수 있음 · 연초 영업 미확인', map: KUOE_MAP, guide: KUOE_GUIDE, pos: [35.0083, 135.7672] },
+      { time: '17:00', title: 'KUOE KYOTO 본점', kind: 'shop', note: '옵션 · 시계 매장 · 데라마치 산조 · 11:00 – 17:30 (18:00 표기도 있음) · 마지막 입장 17:30 · 화요일 휴무 · 연초 영업 미확인 · 075-286-7929', map: KUOE_MAP, guide: KUOE_GUIDE, pos: [35.0083, 135.7672] },
       { time: '17:30', title: '가와라마치 · 니시키 시장 · 석식', kind: 'food', note: '연초 휴무 점포 많을 수 있음', meal: 'dinner', map: NISHIKI_MAP, pos: [35.00502, 135.76557] },
       { time: '19:24', title: '교토가와라마치역 출발', kind: 'move', note: '한큐 → 사카이스지선 · 약 1시간', map: KAWARAMACHI_MAP, guide: KYOTO_MOVE_GUIDE, pos: [35.00400, 135.76935] },
       { time: '20:30', title: '닛폰바시역 도착', kind: 'move', note: '', map: NIPPONBASHI_MAP, guide: KYOTO_MOVE_GUIDE, pos: [34.66712, 135.50668], far: true },
@@ -352,7 +341,7 @@ const DAYS = [
           lines: [
             '쿠시카츠 · 도테야키 · 도톤보리',
             '토일 10:30 – 22:30 · 주문 마감 22:00',
-            '연초 영업 미확인',
+            '연초 영업 예상 (예년 01.03 10:30 또는 11:00 개점) · 연휴 예약 불가',
           ],
           map: DARUMA_MAP,
         },
@@ -360,8 +349,8 @@ const DAYS = [
           title: '타코야키 · 주하치반 도톤보리점',
           lines: [
             '도톤보리 · 걸으며 간식',
-            '11:00 – 22:00',
-            '연초 영업 미확인',
+            '영업시간 표기 제각각 (21:00 – 23:00 마감) · 정기 휴무 없음',
+            '연초 영업 미확인 · 늦으면 닫혀 있을 수 있음',
           ],
           map: JUHACHIBAN_MAP,
         },
@@ -369,8 +358,8 @@ const DAYS = [
           title: '우동 · 츠루톤탄 소에몬초점',
           lines: [
             '소에몬초 · 도톤보리 강 북쪽',
-            '11:00 – 익일 06:00 · 금토는 08:00 까지',
-            '연초 영업 미확인',
+            '평소 11:00 – 익일 06:00 · 금토 08:00 까지',
+            '연초 영업 예상 (예년 12.31 – 01.03 11:00 – 익일 08:00)',
           ],
           map: TSURUTONTAN_MAP,
         },
@@ -494,10 +483,10 @@ const DAYS = [
       { time: '09:15', title: '긴테쓰닛폰바시역 출발', kind: 'move', note: '쾌속급행 · 급행 · 환승 없음 · 약 40분 · 680엔', map: KINTETSU_NIPPONBASHI_MAP, guide: NARA_MOVE_GUIDE, pos: [34.66691, 135.50570], far: true },
       { time: '09:55', title: '긴테쓰나라역 도착', kind: 'move', note: '', map: KINTETSU_NARA_MAP, guide: NARA_MOVE_GUIDE, pos: [34.68435, 135.82690] },
       { time: '10:00', title: '나라공원 · 사슴', kind: 'sight', note: '', map: NARA_PARK_MAP, pos: [34.68380, 135.83650] },
-      { time: '10:30', title: '고후쿠지', kind: 'sight', note: '', map: KOFUKUJI_MAP, pos: [34.68297, 135.83187] },
+      { time: '10:30', title: '고후쿠지', kind: 'sight', note: '경내 무료 · 오층탑 수리 중', map: KOFUKUJI_MAP, pos: [34.68297, 135.83187] },
       { time: '11:15', title: '도다이지 대불전', kind: 'sight', note: '08:00 – 17:00 · 성인 800엔', map: TODAIJI_MAP, pos: [34.68899, 135.83982] },
       { time: '12:30', title: '중식', kind: 'food', note: '', meal: 'lunch' },
-      { time: '13:30', title: '가스가타이샤', kind: 'sight', note: '', map: KASUGA_MAP, pos: [34.68140, 135.84830] },
+      { time: '13:30', title: '가스가타이샤', kind: 'sight', note: '일반 참배 무료 · 특별 참배 700엔 (16:00 까지)', map: KASUGA_MAP, pos: [34.68140, 135.84830] },
       { time: '15:00', title: '나라마치 산책 · 카페', kind: 'sight', note: '', map: NARAMACHI_MAP, pos: [34.67800, 135.82950] },
       { time: '17:30', title: '석식', kind: 'food', note: '', meal: 'dinner' },
       { time: '19:00', title: '긴테쓰나라역 출발', kind: 'move', note: '쾌속급행 · 급행 · 약 40분 · 680엔', map: KINTETSU_NARA_MAP, guide: NARA_MOVE_GUIDE, pos: [34.68455, 135.82715] },
@@ -514,9 +503,9 @@ const DAYS = [
           tag: '재방문',
           lines: [
             '난바 1-5-3 시스터 빌딩 지하 1층 · 호젠지 근처',
-            '19:00 – · 주문 마감 24:00 (01:00 · 04:00 표기도 있음)',
-            '일요일 · 공휴일 휴무 표기 · 01.04 영업 확인 필요 · 06-6213-5050',
-            '공연 일정 · 요금 미확인',
+            '19:00 – · 주문 마감 24:00 (공식) · 일요일 · 공휴일 휴무',
+            'DJ 음악 카페 바 · 공연 일정 · 요금 미확인',
+            '01.04 (월) 정기 휴무 아님 · 연초 영업 미확인 · 06-6213-5050',
           ],
           map: BEATCAFE_MAP,
         },
@@ -524,8 +513,8 @@ const DAYS = [
           title: '카스 우동 · 우노타케',
           lines: [
             '니시신사이바시 2-9-5 2층 · 난바역 25번 출구 도보 5분',
-            '20:00 – 익일 03:00 · 수요일 휴무',
-            '연초 영업 미확인',
+            '18:00 – 익일 01:00 (공식 Threads) · 20:00 – 03:00 표기도 있음 · 재료 소진 시 조기 마감',
+            '수요일 휴무 · 연초 영업 미확인 · X @unotake 공지 확인',
           ],
           map: UNOTAKE_MAP,
         },
@@ -547,8 +536,9 @@ const DAYS = [
         tag: '초안',
         lines: [
           '긴테쓰나라역에서 도보 5 – 10분',
-          '오층탑은 수리 중일 수 있음 (미확인)',
-          '시간 · 요금 미확인',
+          '오층탑은 대규모 수리 중 (2030년대까지) · 가림막',
+          '경내 무료 · 국보관 900엔 · 중금당 · 동금당 각 500엔 · 공통권 1,600엔',
+          '09:00 – 17:00 · 최종 접수 16:45',
         ],
         map: KOFUKUJI_MAP,
         guide: NARA_GUIDE,
@@ -569,7 +559,8 @@ const DAYS = [
         tag: '초안',
         lines: [
           '긴테쓰나라역에서 도보 약 25분',
-          '시간 · 요금 미확인',
+          '일반 참배 무료 · 07:00 – 17:00 (11 – 2월)',
+          '본전 특별 참배 700엔 · 09:00 – 16:00 · 연초 제례로 제한될 수 있음',
         ],
         map: KASUGA_MAP,
         guide: NARA_GUIDE,
