@@ -124,6 +124,12 @@ const KOFUKUJI_GUIDE = 'https://app.notion.com/p/433cc46d5f5381dbb77deb7c9db09ca
 const TODAIJI_GUIDE = 'https://app.notion.com/p/433cc46d5f5381fd9101df2847d59bca';
 const KASUGA_GUIDE = 'https://app.notion.com/p/433cc46d5f53810b977fdf4938e149d8';
 const NARAMACHI_GUIDE = 'https://app.notion.com/p/433cc46d5f53815caa63e8659ef201f2';
+const ARASHIYAMA_GUIDE = 'https://app.notion.com/p/433cc46d5f5381339410c24ec6fc1a20';
+const TENRYUJI_GUIDE = 'https://app.notion.com/p/433cc46d5f5381b08e77d974508dab33';
+const KIYOMIZU_GUIDE = 'https://app.notion.com/p/433cc46d5f5381be884fdec860f79577';
+const SANNENZAKA_GUIDE = 'https://app.notion.com/p/433cc46d5f5381c1964eebd2c2081a56';
+const GION_GUIDE = 'https://app.notion.com/p/433cc46d5f538106873edbe36a3c4d1f';
+const DOTONBORI_GUIDE = 'https://app.notion.com/p/433cc46d5f5381028450d87ff3eed686';
 const KAIYUKAN_GUIDE = 'https://app.notion.com/p/41dcc46d5f5381daaf06efe12ec73f6e';
 const KAIYUKAN_MOVE_GUIDE = 'https://app.notion.com/p/41dcc46d5f53814c9918d3c59d8ec552';
 const OSAKAKO_GUIDE = 'https://app.notion.com/p/41dcc46d5f538174a61ad94e3560285e';
@@ -164,9 +170,9 @@ const DAYS = [
       { time: '16:30', title: '오사카코역 출발', kind: 'move', note: '주오선 → 사카이스지선 · 약 25분 · 290엔', map: OSAKAKO_MAP, guide: KAIYUKAN_MOVE_GUIDE, pos: [34.6537, 135.4341], route: route('大阪港駅', '大阪メトロ日本橋駅') },
       { time: '16:55', title: '닛폰바시역 도착', kind: 'move', note: '', map: NIPPONBASHI_MAP, guide: KAIYUKAN_MOVE_GUIDE, pos: [34.66712, 135.50668] },
       { time: '17:15', title: '숙소 체크인', kind: 'stay', note: 'BON 콘도 난바 니혼바시', map: STAY_MAP, guide: '#stay', pos: [34.66824, 135.5074] },
-      { time: '17:45', title: '근처 거리 구경', kind: 'sight', note: '후보' },
+      { time: '17:45', title: '근처 거리 구경', kind: 'sight', note: '후보', map: DOTONBORI_MAP, guide: DOTONBORI_GUIDE },
       { time: '저녁', title: '석식', kind: 'food', note: '', meal: 'dinner' },
-      { time: '20:00', title: '도톤보리 · 거리 구경', kind: 'sight', note: '', map: DOTONBORI_MAP, pos: [34.66903, 135.50157] },
+      { time: '20:00', title: '도톤보리 · 거리 구경', kind: 'sight', note: '', map: DOTONBORI_MAP, guide: DOTONBORI_GUIDE, pos: [34.66903, 135.50157] },
       { time: '21:00', title: '야식', kind: 'food', note: '', meal: 'night' },
     ],
     meals: {
@@ -301,17 +307,17 @@ const DAYS = [
       { time: '08:00', title: '숙소 출발', kind: 'stay', note: '' },
       { time: '08:10', title: '닛폰바시역 출발', kind: 'move', note: '사카이스지선 → 한큐 (환승 2회) · 약 1시간 5분 · 630엔', map: NIPPONBASHI_MAP, guide: KYOTO_MOVE_GUIDE, pos: [34.6669, 135.5064], far: true, route: route('大阪メトロ日本橋駅', '阪急嵐山駅') },
       { time: '09:15', title: '한큐 아라시야마역 도착', kind: 'move', note: '', map: HANKYU_ARASHIYAMA_MAP, guide: KYOTO_MOVE_GUIDE, pos: [35.0102, 135.6820] },
-      { time: '09:20', title: '도게츠교', kind: 'sight', note: '아라시야마', map: TOGETSU_MAP, pos: [35.01287, 135.67776] },
-      { time: '09:50', title: '텐류지 소겐치 정원', kind: 'sight', note: '08:30 – 17:00 · 정원 500엔', map: TENRYUJI_MAP, pos: [35.01622, 135.67294] },
-      { time: '10:50', title: '대나무숲 (치쿠린)', kind: 'sight', note: '', map: CHIKURIN_MAP, pos: [35.0170, 135.6717] },
+      { time: '09:20', title: '도게츠교', kind: 'sight', note: '아라시야마', map: TOGETSU_MAP, guide: ARASHIYAMA_GUIDE, pos: [35.01287, 135.67776] },
+      { time: '09:50', title: '텐류지 소겐치 정원', kind: 'sight', note: '08:30 – 17:00 · 정원 500엔', map: TENRYUJI_MAP, guide: TENRYUJI_GUIDE, pos: [35.01622, 135.67294] },
+      { time: '10:50', title: '대나무숲 (치쿠린)', kind: 'sight', note: '', map: CHIKURIN_MAP, guide: ARASHIYAMA_GUIDE, pos: [35.0170, 135.6717] },
       { time: '12:00', title: '중식 · 아라시야마', kind: 'food', note: '', meal: 'lunch' },
       { time: '13:00', title: '한큐 아라시야마역 출발', kind: 'move', note: '가쓰라 환승 · 약 20분 · 240엔', map: HANKYU_ARASHIYAMA_MAP, guide: KYOTO_MOVE_GUIDE, route: route('阪急嵐山駅', '京都河原町駅') },
       { time: '13:20', title: '교토가와라마치역 도착', kind: 'move', note: '', map: KAWARAMACHI_MAP, guide: KYOTO_MOVE_GUIDE, pos: [35.00376, 135.76961] },
       { time: '13:30', title: '가와라마치에서 시버스 탑승', kind: 'move', note: '기요미즈데라 방향 · 207 · 84 · 46 · 205 등', map: KAWARAMACHI_MAP, guide: KYOTO_MOVE_GUIDE, route: route('京都河原町駅', '清水寺') },
-      { time: '14:00', title: '기요미즈데라', kind: 'sight', note: '06:00 – 18:00 · 성인 500엔', map: KIYOMIZU_MAP, pos: [34.99430, 135.78444] },
-      { time: '15:15', title: '산넨자카 · 니넨자카', kind: 'sight', note: '내리막 도보', map: SANNENZAKA_MAP, pos: [34.99753, 135.78106] },
-      { time: '16:00', title: '야사카 신사', kind: 'sight', note: '', map: GION_MAP, pos: [35.00360, 135.77826] },
-      { time: '16:30', title: '기온 하나미코지', kind: 'sight', note: '메인 거리만 · 옆 골목은 출입 · 촬영 금지', map: HANAMIKOJI_MAP, pos: [35.0022, 135.7752] },
+      { time: '14:00', title: '기요미즈데라', kind: 'sight', note: '06:00 – 18:00 · 성인 500엔', map: KIYOMIZU_MAP, guide: KIYOMIZU_GUIDE, pos: [34.99430, 135.78444] },
+      { time: '15:15', title: '산넨자카 · 니넨자카', kind: 'sight', note: '내리막 도보', map: SANNENZAKA_MAP, guide: SANNENZAKA_GUIDE, pos: [34.99753, 135.78106] },
+      { time: '16:00', title: '야사카 신사', kind: 'sight', note: '', map: GION_MAP, guide: GION_GUIDE, pos: [35.00360, 135.77826] },
+      { time: '16:30', title: '기온 하나미코지', kind: 'sight', note: '메인 거리만 · 옆 골목은 출입 · 촬영 금지', map: HANAMIKOJI_MAP, guide: GION_GUIDE, pos: [35.0022, 135.7752] },
       { time: '17:00', title: 'KUOE KYOTO 본점', kind: 'shop', note: '옵션 · 시계 매장 · 데라마치 산조 · 11:00 – 17:30 (18:00 표기도 있음) · 마지막 입장 17:30 · 화요일 휴무 · 연초 영업 미확인 · 075-286-7929', map: KUOE_MAP, guide: KUOE_GUIDE, pos: [35.0083, 135.7672] },
       { time: '17:30', title: '가와라마치 · 니시키 시장 · 석식', kind: 'food', note: '연초 휴무 점포 많을 수 있음', meal: 'dinner', map: NISHIKI_MAP, pos: [35.00502, 135.76557] },
       { time: '19:24', title: '교토가와라마치역 출발', kind: 'move', note: '한큐 → 사카이스지선 · 약 1시간', map: KAWARAMACHI_MAP, guide: KYOTO_MOVE_GUIDE, pos: [35.00400, 135.76935], route: route('京都河原町駅', '大阪メトロ日本橋駅') },
@@ -384,7 +390,7 @@ const DAYS = [
           '토롯코 열차 · 호즈강 뱃놀이는 01.03 운휴',
         ],
         map: TOGETSU_MAP,
-        guide: KYOTO_GUIDE,
+        guide: ARASHIYAMA_GUIDE,
       },
       {
         title: '텐류지 소겐치 정원',
@@ -395,7 +401,7 @@ const DAYS = [
           '정원만 약 30분',
         ],
         map: TENRYUJI_MAP,
-        guide: KYOTO_GUIDE,
+        guide: TENRYUJI_GUIDE,
       },
       {
         title: '기요미즈데라',
@@ -406,7 +412,7 @@ const DAYS = [
           '성인 500엔',
         ],
         map: KIYOMIZU_MAP,
-        guide: KYOTO_GUIDE,
+        guide: KIYOMIZU_GUIDE,
       },
       {
         title: '산넨자카 · 니넨자카',
@@ -415,7 +421,7 @@ const DAYS = [
           '기요미즈데라에서 야사카 신사 쪽으로 내려가는 돌길',
         ],
         map: SANNENZAKA_MAP,
-        guide: KYOTO_GUIDE,
+        guide: SANNENZAKA_GUIDE,
       },
       {
         title: '야사카 신사 · 기온 하나미코지',
@@ -425,7 +431,7 @@ const DAYS = [
           '옆 골목 돌길은 사도 · 출입 · 촬영 금지 (벌금 1만엔 표지)',
         ],
         map: HANAMIKOJI_MAP,
-        guide: KYOTO_GUIDE,
+        guide: GION_GUIDE,
       },
       {
         title: 'KUOE KYOTO 본점',
