@@ -79,6 +79,9 @@ const DARUMA_MAP = 'https://www.google.com/maps/search/?api=1&query=%E5%85%83%E7
 const JUHACHIBAN_MAP = 'https://www.google.com/maps/search/?api=1&query=%E3%81%9F%E3%81%93%E7%84%BC%E5%8D%81%E5%85%AB%E7%95%AA%20%E9%81%93%E9%A0%93%E5%A0%80%E5%BA%97';
 const TSURUTONTAN_MAP = 'https://www.google.com/maps/search/?api=1&query=%E3%81%A4%E3%82%8B%E3%81%A8%E3%82%93%E3%81%9F%E3%82%93%20%E5%AE%97%E5%8F%B3%E8%A1%9B%E9%96%80%E7%94%BA%E5%BA%97';
 const UNOTAKE_MAP = 'https://www.google.com/maps/search/?api=1&query=%E3%81%8B%E3%81%99%E3%81%86%E3%81%A9%E3%82%93%20%E3%81%86%E3%81%AE%E3%81%9F%E3%81%91%20%E8%A5%BF%E5%BF%83%E6%96%8E%E6%A9%8B';
+const SHIZUKA_MAP = 'https://www.google.com/maps/search/?api=1&query=%E5%BF%97%E6%B4%A5%E9%A6%99%20%E5%85%AC%E5%9C%92%E5%BA%97%20%E5%A5%88%E8%89%AF';
+const ICHIJO_MAP = 'https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E6%9D%A1%20%E6%9D%B1%E5%90%91%E9%80%9A%E5%BA%97%20%E5%A5%88%E8%89%AF';
+const TSUNOFURI_MAP = 'https://www.google.com/maps/search/?api=1&query=%E3%81%A4%E3%81%AE%E3%81%B5%E3%82%8A%20%E5%A5%88%E8%89%AF';
 
 // 여러 끼니에 후보로 들어가는 가게
 const SASHISU = {
@@ -105,6 +108,8 @@ const KUCHIBASHI_MAP = 'https://maps.app.goo.gl/y3uqXU2gqjtJRiHbA';
 const ONSEN_MAP = 'https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E7%84%B6%E6%B8%A9%E6%B3%89+%E6%B3%89%E5%B7%9E%E3%81%AE%E6%B9%AF+%E9%96%A2%E8%A5%BF%E7%A9%BA%E6%B8%AF';
 
 // 가이드 (Notion). 시내 이동: 간사이공항역 → 숙소
+// 구글 지도 대중교통 경로 링크 (출발 시각은 지정 불가 · 누른 시점 기준)
+const route = (from, to) => `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(from)}&destination=${encodeURIComponent(to)}&travelmode=transit`;
 const CITY_GUIDE = 'https://app.notion.com/p/41acc46d5f5381d188bcd56444408b50';
 const RINKU_GUIDE = 'https://app.notion.com/p/41bcc46d5f538186acf4fffcef387d97';
 const DONKI_GUIDE = 'https://app.notion.com/p/41bcc46d5f53811694fbfaa3574284f7';
@@ -144,14 +149,14 @@ const DAYS = [
       { time: '09:30', title: '간사이 T1 도착 · 입국', kind: 'flight', note: 'Visit Japan Web QR · 입국 후 걸어서 공항역 (2층 직결)', who: ['코2'], guide: '#g-vjw' },
       { time: '10:15', title: '난카이선 개찰구 앞 집합', kind: 'meet', note: '간사이공항역 · JR 개찰구 아님', map: MEET_MAP },
       { time: '10:20', title: 'ICOCA 구매', kind: 'move', note: '공항역 JR 매표기 (파란색) · 1인 1장 2,000엔 · 현금만', guide: '#g-icoca' },
-      { time: '10:30', title: '간사이공항역 출발', kind: 'move', note: '난카이 공항급행 난바행 · 약 45분 · 970엔 · ICOCA 로 탑승', map: MEET_MAP, guide: CITY_GUIDE, pos: [34.4358, 135.24354], far: true },
+      { time: '10:30', title: '간사이공항역 출발', kind: 'move', note: '난카이 공항급행 난바행 · 약 45분 · 970엔 · ICOCA 로 탑승', map: MEET_MAP, guide: CITY_GUIDE, pos: [34.4358, 135.24354], far: true, route: route('関西空港駅', '南海なんば駅') },
       { time: '11:15', title: '난카이 난바역 도착', kind: 'move', note: '숙소까지 도보 10 – 15분', map: NAMBA_MAP, guide: CITY_GUIDE, pos: [34.6634, 135.502] },
       { time: '11:30', title: '숙소 1층 짐 보관', kind: 'stay', note: '셀프 보관 · 선착순 · 캐리어 잠그기', map: STAY_MAP, guide: '#stay', pos: [34.66802, 135.50714] },
       { time: '12:00', title: '중식', kind: 'food', note: '', meal: 'lunch' },
-      { time: '13:20', title: '닛폰바시역 출발', kind: 'move', note: '사카이스지선 → 주오선 (사카이스지혼마치 환승) · 약 25분 · 290엔', map: NIPPONBASHI_MAP, guide: KAIYUKAN_MOVE_GUIDE, pos: [34.6669, 135.5064] },
+      { time: '13:20', title: '닛폰바시역 출발', kind: 'move', note: '사카이스지선 → 주오선 (사카이스지혼마치 환승) · 약 25분 · 290엔', map: NIPPONBASHI_MAP, guide: KAIYUKAN_MOVE_GUIDE, pos: [34.6669, 135.5064], route: route('大阪メトロ日本橋駅', '大阪港駅') },
       { time: '13:45', title: '오사카코역 도착', kind: 'move', note: '가이유칸까지 도보 약 5분', map: OSAKAKO_MAP, guide: KAIYUKAN_MOVE_GUIDE, pos: [34.65348, 135.43379] },
       { time: '14:00', title: '가이유칸 (오사카 수족관)', kind: 'sight', note: '연초 영업 예상 (2026 실적 01.02 08:30 – 20:00 · 입장 마감 19:00) · 요금 날짜별 변동 · 날짜 지정 e티켓 권장', map: KAIYUKAN_MAP, guide: KAIYUKAN_GUIDE, pos: [34.65516, 135.42939] },
-      { time: '16:30', title: '오사카코역 출발', kind: 'move', note: '주오선 → 사카이스지선 · 약 25분 · 290엔', map: OSAKAKO_MAP, guide: KAIYUKAN_MOVE_GUIDE, pos: [34.6537, 135.4341] },
+      { time: '16:30', title: '오사카코역 출발', kind: 'move', note: '주오선 → 사카이스지선 · 약 25분 · 290엔', map: OSAKAKO_MAP, guide: KAIYUKAN_MOVE_GUIDE, pos: [34.6537, 135.4341], route: route('大阪港駅', '大阪メトロ日本橋駅') },
       { time: '16:55', title: '닛폰바시역 도착', kind: 'move', note: '', map: NIPPONBASHI_MAP, guide: KAIYUKAN_MOVE_GUIDE, pos: [34.66712, 135.50668] },
       { time: '17:15', title: '숙소 체크인', kind: 'stay', note: 'BON 콘도 난바 니혼바시', map: STAY_MAP, guide: '#stay', pos: [34.66824, 135.5074] },
       { time: '17:45', title: '근처 거리 구경', kind: 'sight', note: '후보' },
@@ -289,22 +294,22 @@ const DAYS = [
     guide: KYOTO_GUIDE,
     items: [
       { time: '08:00', title: '숙소 출발', kind: 'stay', note: '' },
-      { time: '08:10', title: '닛폰바시역 출발', kind: 'move', note: '사카이스지선 → 한큐 (환승 2회) · 약 1시간 5분 · 630엔', map: NIPPONBASHI_MAP, guide: KYOTO_MOVE_GUIDE, pos: [34.6669, 135.5064], far: true },
+      { time: '08:10', title: '닛폰바시역 출발', kind: 'move', note: '사카이스지선 → 한큐 (환승 2회) · 약 1시간 5분 · 630엔', map: NIPPONBASHI_MAP, guide: KYOTO_MOVE_GUIDE, pos: [34.6669, 135.5064], far: true, route: route('大阪メトロ日本橋駅', '阪急嵐山駅') },
       { time: '09:15', title: '한큐 아라시야마역 도착', kind: 'move', note: '', map: HANKYU_ARASHIYAMA_MAP, guide: KYOTO_MOVE_GUIDE, pos: [35.0102, 135.6820] },
       { time: '09:20', title: '도게츠교', kind: 'sight', note: '아라시야마', map: TOGETSU_MAP, pos: [35.01287, 135.67776] },
       { time: '09:50', title: '텐류지 소겐치 정원', kind: 'sight', note: '08:30 – 17:00 · 정원 500엔', map: TENRYUJI_MAP, pos: [35.01622, 135.67294] },
       { time: '10:50', title: '대나무숲 (치쿠린)', kind: 'sight', note: '', map: CHIKURIN_MAP, pos: [35.0170, 135.6717] },
       { time: '12:00', title: '중식 · 아라시야마', kind: 'food', note: '', meal: 'lunch' },
-      { time: '13:00', title: '한큐 아라시야마역 출발', kind: 'move', note: '가쓰라 환승 · 약 20분 · 240엔', map: HANKYU_ARASHIYAMA_MAP, guide: KYOTO_MOVE_GUIDE },
+      { time: '13:00', title: '한큐 아라시야마역 출발', kind: 'move', note: '가쓰라 환승 · 약 20분 · 240엔', map: HANKYU_ARASHIYAMA_MAP, guide: KYOTO_MOVE_GUIDE, route: route('阪急嵐山駅', '京都河原町駅') },
       { time: '13:20', title: '교토가와라마치역 도착', kind: 'move', note: '', map: KAWARAMACHI_MAP, guide: KYOTO_MOVE_GUIDE, pos: [35.00376, 135.76961] },
-      { time: '13:30', title: '가와라마치에서 시버스 탑승', kind: 'move', note: '기요미즈데라 방향 · 207 · 84 · 46 · 205 등', map: KAWARAMACHI_MAP, guide: KYOTO_MOVE_GUIDE },
+      { time: '13:30', title: '가와라마치에서 시버스 탑승', kind: 'move', note: '기요미즈데라 방향 · 207 · 84 · 46 · 205 등', map: KAWARAMACHI_MAP, guide: KYOTO_MOVE_GUIDE, route: route('京都河原町駅', '清水寺') },
       { time: '14:00', title: '기요미즈데라', kind: 'sight', note: '06:00 – 18:00 · 성인 500엔', map: KIYOMIZU_MAP, pos: [34.99430, 135.78444] },
       { time: '15:15', title: '산넨자카 · 니넨자카', kind: 'sight', note: '내리막 도보', map: SANNENZAKA_MAP, pos: [34.99753, 135.78106] },
       { time: '16:00', title: '야사카 신사', kind: 'sight', note: '', map: GION_MAP, pos: [35.00360, 135.77826] },
       { time: '16:30', title: '기온 하나미코지', kind: 'sight', note: '메인 거리만 · 옆 골목은 출입 · 촬영 금지', map: HANAMIKOJI_MAP, pos: [35.0022, 135.7752] },
       { time: '17:00', title: 'KUOE KYOTO 본점', kind: 'shop', note: '옵션 · 시계 매장 · 데라마치 산조 · 11:00 – 17:30 (18:00 표기도 있음) · 마지막 입장 17:30 · 화요일 휴무 · 연초 영업 미확인 · 075-286-7929', map: KUOE_MAP, guide: KUOE_GUIDE, pos: [35.0083, 135.7672] },
       { time: '17:30', title: '가와라마치 · 니시키 시장 · 석식', kind: 'food', note: '연초 휴무 점포 많을 수 있음', meal: 'dinner', map: NISHIKI_MAP, pos: [35.00502, 135.76557] },
-      { time: '19:24', title: '교토가와라마치역 출발', kind: 'move', note: '한큐 → 사카이스지선 · 약 1시간', map: KAWARAMACHI_MAP, guide: KYOTO_MOVE_GUIDE, pos: [35.00400, 135.76935] },
+      { time: '19:24', title: '교토가와라마치역 출발', kind: 'move', note: '한큐 → 사카이스지선 · 약 1시간', map: KAWARAMACHI_MAP, guide: KYOTO_MOVE_GUIDE, pos: [35.00400, 135.76935], route: route('京都河原町駅', '大阪メトロ日本橋駅') },
       { time: '20:30', title: '닛폰바시역 도착', kind: 'move', note: '', map: NIPPONBASHI_MAP, guide: KYOTO_MOVE_GUIDE, pos: [34.66712, 135.50668], far: true },
       { time: '21:00', title: '야식 · 도톤보리', kind: 'food', note: '', meal: 'night', map: DOTONBORI_MAP },
     ],
@@ -480,7 +485,7 @@ const DAYS = [
     guide: NARA_GUIDE,
     items: [
       { time: '09:00', title: '숙소 출발', kind: 'stay', note: '' },
-      { time: '09:15', title: '긴테쓰닛폰바시역 출발', kind: 'move', note: '쾌속급행 · 급행 · 환승 없음 · 약 40분 · 680엔', map: KINTETSU_NIPPONBASHI_MAP, guide: NARA_MOVE_GUIDE, pos: [34.66691, 135.50570], far: true },
+      { time: '09:15', title: '긴테쓰닛폰바시역 출발', kind: 'move', note: '쾌속급행 · 급행 · 환승 없음 · 약 40분 · 680엔', map: KINTETSU_NIPPONBASHI_MAP, guide: NARA_MOVE_GUIDE, pos: [34.66691, 135.50570], far: true, route: route('近鉄日本橋駅', '近鉄奈良駅') },
       { time: '09:55', title: '긴테쓰나라역 도착', kind: 'move', note: '', map: KINTETSU_NARA_MAP, guide: NARA_MOVE_GUIDE, pos: [34.68435, 135.82690] },
       { time: '10:00', title: '나라공원 · 사슴', kind: 'sight', note: '', map: NARA_PARK_MAP, pos: [34.68380, 135.83650] },
       { time: '10:30', title: '고후쿠지', kind: 'sight', note: '경내 무료 · 오층탑 수리 중', map: KOFUKUJI_MAP, pos: [34.68297, 135.83187] },
@@ -489,14 +494,44 @@ const DAYS = [
       { time: '13:30', title: '가스가타이샤', kind: 'sight', note: '일반 참배 무료 · 특별 참배 700엔 (16:00 까지)', map: KASUGA_MAP, pos: [34.68140, 135.84830] },
       { time: '15:00', title: '나라마치 산책 · 카페', kind: 'sight', note: '', map: NARAMACHI_MAP, pos: [34.67800, 135.82950] },
       { time: '17:30', title: '석식', kind: 'food', note: '', meal: 'dinner' },
-      { time: '19:00', title: '긴테쓰나라역 출발', kind: 'move', note: '쾌속급행 · 급행 · 약 40분 · 680엔', map: KINTETSU_NARA_MAP, guide: NARA_MOVE_GUIDE, pos: [34.68455, 135.82715] },
+      { time: '19:00', title: '긴테쓰나라역 출발', kind: 'move', note: '쾌속급행 · 급행 · 약 40분 · 680엔', map: KINTETSU_NARA_MAP, guide: NARA_MOVE_GUIDE, pos: [34.68455, 135.82715], route: route('近鉄奈良駅', '近鉄日本橋駅') },
       { time: '19:40', title: '긴테쓰닛폰바시역 도착', kind: 'move', note: '', map: KINTETSU_NIPPONBASHI_MAP, guide: NARA_MOVE_GUIDE, pos: [34.66710, 135.50595], far: true },
       { time: '21:00', title: '야식 · 난바', kind: 'food', note: '', meal: 'night' },
     ],
     meals: {
       breakfast: [],
-      lunch: [],
-      dinner: [],
+      lunch: [
+        {
+          title: '가마메시 · 시즈카 공원점',
+          tag: '1순위',
+          lines: [
+            '나라국립박물관 북쪽 · 도다이지에서 가까움',
+            '주문 후 솥마다 직화로 짓는 가마메시',
+            '평일 11:00 – 15:00 (주문 마감) · 화요일 · 월 1회 부정기 휴무',
+            '01.03 부터 영업 (공식 공지) · 점심 전부터 줄',
+          ],
+          map: SHIZUKA_MAP,
+        },
+      ],
+      dinner: [
+        {
+          title: '이자카야 · 이치조 히가시무키점',
+          lines: [
+            '긴테쓰나라역 도보 2분',
+            '해산물 · 야마토 식재료',
+            '평일 17:00 – 23:30 · 연중무휴 표기 · 연초 영업 미확인',
+          ],
+          map: ICHIJO_MAP,
+        },
+        {
+          title: '이자카야 · 츠노후리',
+          lines: [
+            '나라관광회관 지하 2층 · 긴테쓰나라역 도보 1분',
+            '평일 17:00 – 익일 01:00 · 정기 휴무 없음 · 연초 영업 미확인',
+          ],
+          map: TSUNOFURI_MAP,
+        },
+      ],
       night: [
         {
           title: '라이브 음악 바 · BEAT CAFE MIXX',
@@ -584,12 +619,12 @@ const DAYS = [
     guide: DAY4_GUIDE,
     items: [
       { time: '10:00', title: '숙소 체크아웃', kind: 'stay', note: '', guide: '#stay', pos: [34.66802, 135.50714], far: true },
-      { time: '10:30', title: '난카이 난바역 출발', kind: 'move', note: '공항급행 · 환승 없음 · 약 40분 · 820엔', map: NAMBA_MAP, guide: RINKU_GUIDE, pos: [34.66340, 135.50200], far: true },
+      { time: '10:30', title: '난카이 난바역 출발', kind: 'move', note: '공항급행 · 환승 없음 · 약 40분 · 820엔', map: NAMBA_MAP, guide: RINKU_GUIDE, pos: [34.66340, 135.50200], far: true, route: route('南海なんば駅', 'りんくうタウン駅') },
       { time: '11:10', title: '린쿠타운역 도착', kind: 'move', note: '', map: RINKU_STATION_MAP, guide: RINKU_GUIDE, pos: [34.41075, 135.29966] },
       { time: '11:30', title: '점심 · 린쿠 프리미엄 아울렛', kind: 'shop', note: '역에서 도보 약 6분 · 10:00 – 20:00', map: OUTLET_MAP, guide: OUTLET_GUIDE, pos: [34.40811, 135.29506] },
       { time: '13:00', title: '돈키호테 린쿠점', kind: 'shop', note: '역에서 도보 약 5분', map: DONKI_MAP, guide: DONKI_GUIDE, pos: [34.40769, 135.29848] },
       { time: '14:00', title: '센슈노유 온천', kind: 'sight', note: '수건 대여 100엔 · 목욕 수건 200엔', map: ONSEN_MAP, guide: ONSEN_GUIDE, pos: [34.41501, 135.29838] },
-      { time: '16:30', title: '린쿠타운역 출발', kind: 'move', note: '공항급행 · 6분 · 370엔', map: RINKU_STATION_MAP, guide: RINKU_GUIDE, pos: [34.41095, 135.29992] },
+      { time: '16:30', title: '린쿠타운역 출발', kind: 'move', note: '공항급행 · 6분 · 370엔', map: RINKU_STATION_MAP, guide: RINKU_GUIDE, pos: [34.41095, 135.29992], route: route('りんくうタウン駅', '関西空港駅') },
       { time: '16:36', title: '간사이공항역 도착', kind: 'move', note: '', map: MEET_MAP, guide: RINKU_GUIDE, pos: [34.43580, 135.24354], far: true },
       { time: '16:40', title: '난카이선 개찰구 앞 해산', kind: 'meet', note: '코2 는 걸어서 T1 · 코1 이1 은 에어로플라자 앞 셔틀로 T2 (7 – 9분)', map: MEET_MAP },
       { time: '19:20', title: '간사이 T1 출발', kind: 'flight', note: 'TW314', who: ['코2'] },

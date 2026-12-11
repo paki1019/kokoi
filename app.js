@@ -258,6 +258,7 @@ function renderDays() {
                 <span class="links__items" hidden>
                   ${it.map ? `<a href="${esc(it.map)}" target="_blank" rel="noopener" aria-label="지도" title="지도">📍</a>` : ''}
                   ${it.guide ? `<a href="${esc(it.guide)}"${it.guide.startsWith('#') ? '' : ' target="_blank" rel="noopener"'} aria-label="가이드" title="가이드">📖</a>` : ''}
+                  ${it.route ? `<a href="${esc(it.route)}" target="_blank" rel="noopener" aria-label="구글 경로" title="구글 경로">🧭</a>` : ''}
                 </span>
                 <button class="more" type="button" aria-expanded="false" aria-label="지도 · 가이드 열기">⋯</button>
               </div>` : ''}
