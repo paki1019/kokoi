@@ -119,6 +119,11 @@ const KYOTO_GUIDE = 'https://app.notion.com/p/41bcc46d5f538124a229cff92d8259b1';
 const NARA_GUIDE = 'https://app.notion.com/p/41bcc46d5f538144bfddfeae0cf71515';
 const KYOTO_MOVE_GUIDE = 'https://app.notion.com/p/41bcc46d5f53812492dbfa38934dcff3';
 const NARA_MOVE_GUIDE = 'https://app.notion.com/p/41bcc46d5f5381d4acb8de365d700dc1';
+const NARA_PARK_GUIDE = 'https://app.notion.com/p/433cc46d5f53816f9ce6d9ed380df624';
+const KOFUKUJI_GUIDE = 'https://app.notion.com/p/433cc46d5f5381dbb77deb7c9db09caa';
+const TODAIJI_GUIDE = 'https://app.notion.com/p/433cc46d5f5381fd9101df2847d59bca';
+const KASUGA_GUIDE = 'https://app.notion.com/p/433cc46d5f53810b977fdf4938e149d8';
+const NARAMACHI_GUIDE = 'https://app.notion.com/p/433cc46d5f53815caa63e8659ef201f2';
 const KAIYUKAN_GUIDE = 'https://app.notion.com/p/41dcc46d5f5381daaf06efe12ec73f6e';
 const KAIYUKAN_MOVE_GUIDE = 'https://app.notion.com/p/41dcc46d5f53814c9918d3c59d8ec552';
 const OSAKAKO_GUIDE = 'https://app.notion.com/p/41dcc46d5f538174a61ad94e3560285e';
@@ -487,12 +492,12 @@ const DAYS = [
       { time: '09:00', title: '숙소 출발', kind: 'stay', note: '' },
       { time: '09:15', title: '긴테쓰닛폰바시역 출발', kind: 'move', note: '쾌속급행 · 급행 · 환승 없음 · 약 40분 · 680엔', map: KINTETSU_NIPPONBASHI_MAP, guide: NARA_MOVE_GUIDE, pos: [34.66691, 135.50570], far: true, route: route('近鉄日本橋駅', '近鉄奈良駅') },
       { time: '09:55', title: '긴테쓰나라역 도착', kind: 'move', note: '', map: KINTETSU_NARA_MAP, guide: NARA_MOVE_GUIDE, pos: [34.68435, 135.82690] },
-      { time: '10:00', title: '나라공원 · 사슴', kind: 'sight', note: '', map: NARA_PARK_MAP, pos: [34.68380, 135.83650] },
-      { time: '10:30', title: '고후쿠지', kind: 'sight', note: '경내 무료 · 오층탑 수리 중', map: KOFUKUJI_MAP, pos: [34.68297, 135.83187] },
-      { time: '11:15', title: '도다이지 대불전', kind: 'sight', note: '08:00 – 17:00 · 성인 800엔', map: TODAIJI_MAP, pos: [34.68899, 135.83982] },
+      { time: '10:00', title: '나라공원 · 사슴', kind: 'sight', note: '', map: NARA_PARK_MAP, guide: NARA_PARK_GUIDE, pos: [34.68380, 135.83650] },
+      { time: '10:30', title: '고후쿠지', kind: 'sight', note: '경내 무료 · 오층탑 수리 중', map: KOFUKUJI_MAP, guide: KOFUKUJI_GUIDE, pos: [34.68297, 135.83187] },
+      { time: '11:15', title: '도다이지 대불전', kind: 'sight', note: '08:00 – 17:00 · 성인 800엔 · 현금만', map: TODAIJI_MAP, guide: TODAIJI_GUIDE, pos: [34.68899, 135.83982] },
       { time: '12:30', title: '중식', kind: 'food', note: '', meal: 'lunch' },
-      { time: '13:30', title: '가스가타이샤', kind: 'sight', note: '일반 참배 무료 · 특별 참배 700엔 (16:00 까지)', map: KASUGA_MAP, pos: [34.68140, 135.84830] },
-      { time: '15:00', title: '나라마치 산책 · 카페', kind: 'sight', note: '', map: NARAMACHI_MAP, pos: [34.67800, 135.82950] },
+      { time: '13:30', title: '가스가타이샤', kind: 'sight', note: '일반 참배 무료 · 특별 참배 700엔 (16:00 까지)', map: KASUGA_MAP, guide: KASUGA_GUIDE, pos: [34.68140, 135.84830] },
+      { time: '15:00', title: '나라마치 산책 · 카페', kind: 'sight', note: '', map: NARAMACHI_MAP, guide: NARAMACHI_GUIDE, pos: [34.67800, 135.82950] },
       { time: '17:30', title: '석식', kind: 'food', note: '', meal: 'dinner' },
       { time: '19:00', title: '긴테쓰나라역 출발', kind: 'move', note: '쾌속급행 · 급행 · 약 40분 · 680엔', map: KINTETSU_NARA_MAP, guide: NARA_MOVE_GUIDE, pos: [34.68455, 135.82715], route: route('近鉄奈良駅', '近鉄日本橋駅') },
       { time: '19:40', title: '긴테쓰닛폰바시역 도착', kind: 'move', note: '', map: KINTETSU_NIPPONBASHI_MAP, guide: NARA_MOVE_GUIDE, pos: [34.66710, 135.50595], far: true },
@@ -564,7 +569,7 @@ const DAYS = [
           '긴테쓰나라역에서 도보 약 8분',
         ],
         map: NARA_PARK_MAP,
-        guide: NARA_GUIDE,
+        guide: NARA_PARK_GUIDE,
       },
       {
         title: '고후쿠지',
@@ -576,18 +581,18 @@ const DAYS = [
           '09:00 – 17:00 · 최종 접수 16:45',
         ],
         map: KOFUKUJI_MAP,
-        guide: NARA_GUIDE,
+        guide: KOFUKUJI_GUIDE,
       },
       {
         title: '도다이지 대불전',
         tag: '초안',
         lines: [
           '긴테쓰나라역에서 도보 약 20분',
-          '08:00 – 17:00 · 최종 입관 16:30',
-          '성인 800엔',
+          '08:00 – 17:00 (11 – 3월) · 무휴',
+          '성인 800엔 · 뮤지엄 세트 1,200엔 · 현금만',
         ],
         map: TODAIJI_MAP,
-        guide: NARA_GUIDE,
+        guide: TODAIJI_GUIDE,
       },
       {
         title: '가스가타이샤',
@@ -598,7 +603,7 @@ const DAYS = [
           '본전 특별 참배 700엔 · 09:00 – 16:00 · 연초 제례로 제한될 수 있음',
         ],
         map: KASUGA_MAP,
-        guide: NARA_GUIDE,
+        guide: KASUGA_GUIDE,
       },
       {
         title: '나라마치',
@@ -608,7 +613,7 @@ const DAYS = [
           '연초 휴무 점포 있을 수 있음',
         ],
         map: NARAMACHI_MAP,
-        guide: NARA_GUIDE,
+        guide: NARAMACHI_GUIDE,
       },
     ],
   },
