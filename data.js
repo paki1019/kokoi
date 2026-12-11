@@ -325,7 +325,6 @@ const DAYS = [
       { time: '21:00', title: '야식 · 도톤보리', kind: 'food', note: '', meal: 'night', map: DOTONBORI_MAP },
     ],
     meals: {
-      breakfast: [],
       lunch: [
         {
           title: '라멘 · 무기노 요아케',
@@ -510,7 +509,6 @@ const DAYS = [
       { time: '21:00', title: '야식 · 난바', kind: 'food', note: '', meal: 'night' },
     ],
     meals: {
-      breakfast: [],
       lunch: [
         {
           title: '가마메시 · 시즈카 공원점',
@@ -632,7 +630,7 @@ const DAYS = [
       { time: '10:00', title: '숙소 체크아웃', kind: 'stay', note: '', guide: '#stay', pos: [34.66802, 135.50714], far: true },
       { time: '10:30', title: '난카이 난바역 출발', kind: 'move', note: '공항급행 · 환승 없음 · 약 40분 · 820엔', map: NAMBA_MAP, guide: RINKU_GUIDE, pos: [34.66340, 135.50200], far: true, route: route('南海なんば駅', 'りんくうタウン駅') },
       { time: '11:10', title: '린쿠타운역 도착', kind: 'move', note: '', map: RINKU_STATION_MAP, guide: RINKU_GUIDE, pos: [34.41075, 135.29966] },
-      { time: '11:30', title: '점심 · 린쿠 프리미엄 아울렛', kind: 'shop', note: '역에서 도보 약 6분 · 10:00 – 20:00', map: OUTLET_MAP, guide: OUTLET_GUIDE, pos: [34.40811, 135.29506] },
+      { time: '11:30', title: '점심 · 린쿠 프리미엄 아울렛', kind: 'shop', note: '역에서 도보 약 6분 · 10:00 – 20:00', meal: 'lunch', map: OUTLET_MAP, guide: OUTLET_GUIDE, pos: [34.40811, 135.29506] },
       { time: '13:00', title: '돈키호테 린쿠점', kind: 'shop', note: '역에서 도보 약 5분', map: DONKI_MAP, guide: DONKI_GUIDE, pos: [34.40769, 135.29848] },
       { time: '14:00', title: '센슈노유 온천', kind: 'sight', note: '수건 대여 100엔 · 목욕 수건 200엔', map: ONSEN_MAP, guide: ONSEN_GUIDE, pos: [34.41501, 135.29838] },
       { time: '16:30', title: '린쿠타운역 출발', kind: 'move', note: '공항급행 · 6분 · 370엔', map: RINKU_STATION_MAP, guide: RINKU_GUIDE, pos: [34.41095, 135.29992], route: route('りんくうタウン駅', '関西空港駅') },
@@ -643,7 +641,48 @@ const DAYS = [
       { time: '20:55', title: '대구 도착', kind: 'flight', note: '', who: ['코2'] },
       { time: '21:50', title: '인천 도착', kind: 'flight', note: '', who: ['코1', '이1'] },
     ],
-    meals: { breakfast: [], lunch: [] },
+    meals: {
+      lunch: [
+        {
+          title: '텐푸라 · 마메토라 (まめ寅)',
+          tag: '1순위',
+          lines: [
+            '아울렛 안 텐푸라 전문 식당 · 텐동 · 정식 · 우동',
+            '예전에 먹은 텐동 가게일 가능성 (확인 불가)',
+            '영업시간 · 01.05 영업 미확인 · 072-463-7513',
+          ],
+          map: 'https://platinumaps.jp/d/premiumoutlets-rinku?spot=139635',
+          guide: OUTLET_GUIDE,
+        },
+        {
+          title: '푸드코트 · 린쿠 푸드파크',
+          lines: [
+            '텐푸라 (博多天麩羅 あげてんや) · 라멘 · 타코야키 · 오므라이스 · 야키니쿠 정식 등',
+            '각자 골라 먹기 좋음 · 072-458-4636',
+          ],
+          map: 'https://platinumaps.jp/d/premiumoutlets-rinku?spot=139562',
+          guide: OUTLET_GUIDE,
+        },
+        {
+          title: '우동 · 가마타케 우동',
+          lines: [
+            '치쿠와 튀김 + 반숙 달걀 튀김 우동 (ちく玉天ぶっかけ) · 아카시야키',
+            '072-463-9056',
+          ],
+          map: 'https://platinumaps.jp/d/premiumoutlets-rinku?spot=139667',
+          guide: OUTLET_GUIDE,
+        },
+        {
+          title: '오야코동 · 도리산와',
+          lines: [
+            '나고야 코친 오야코동 전문',
+            '072-468-6858',
+          ],
+          map: 'https://platinumaps.jp/d/premiumoutlets-rinku?poipreview=sHjcghnGv',
+          guide: OUTLET_GUIDE,
+        },
+      ],
+    },
     info: [
       {
         title: '린쿠 프리미엄 아울렛',
