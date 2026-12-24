@@ -51,6 +51,12 @@ const NIPPONBASHI_MAP = 'https://www.google.com/maps/search/?api=1&query=%E6%97%
 const FUSHIMI_MAP = 'https://www.google.com/maps/search/?api=1&query=%E4%BC%8F%E8%A6%8B%E7%A8%B2%E8%8D%B7%E5%A4%A7%E7%A4%BE';
 const KIYOMIZU_MAP = 'https://www.google.com/maps/search/?api=1&query=%E6%B8%85%E6%B0%B4%E5%AF%BA';
 const GION_MAP = 'https://www.google.com/maps/search/?api=1&query=%E5%85%AB%E5%9D%82%E7%A5%9E%E7%A4%BE';
+const KNOT_MAP = 'https://www.google.com/maps/search/?api=1&query=Maker%27s+Watch+Knot+%E3%81%AA%E3%82%93%E3%81%B0%E3%83%91%E3%83%BC%E3%82%AF%E3%82%B9%E3%82%AE%E3%83%A3%E3%83%A9%E3%83%AA%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97';
+const WATCH_SQUARE_MAP = 'https://www.google.com/maps/search/?api=1&query=WATCH+SQUARE+%E3%82%A8%E3%83%87%E3%82%A3%E3%82%AA%E3%83%B3%E3%81%AA%E3%82%93%E3%81%B0%E6%9C%AC%E5%BA%97';
+const BIC_NAMBA_MAP = 'https://www.google.com/maps/search/?api=1&query=%E3%83%93%E3%83%83%E3%82%AF%E3%82%AB%E3%83%A1%E3%83%A9+%E3%81%AA%E3%82%93%E3%81%B0%E5%BA%97';
+const ANIMATE_MAP = 'https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%A4%E3%83%88%E5%A4%A7%E9%98%AA%E6%97%A5%E6%9C%AC%E6%A9%8B';
+const POTR_NAMBA_MAP = 'https://www.google.com/maps/search/?api=1&query=POTR+NAMBA';
+const PORTER_KYOTO_MAP = 'https://www.google.com/maps/search/?api=1&query=PORTER+EXCHANGE+KYOTO';
 const KUOE_MAP = 'https://www.google.com/maps/search/?api=1&query=KUOE+KYOTO+%E6%9C%AC%E5%BA%97+%E5%AF%BA%E7%94%BA%E9%80%9A%E4%B8%89%E6%9D%A1';
 const NISHIKI_MAP = 'https://www.google.com/maps/search/?api=1&query=%E9%8C%A6%E5%B8%82%E5%A0%B4';
 const GIONSHIJO_MAP = 'https://www.google.com/maps/search/?api=1&query=%E4%BA%AC%E9%98%AA+%E7%A5%87%E5%9C%92%E5%9B%9B%E6%9D%A1%E9%A7%85';
@@ -137,6 +143,12 @@ const KUROFUNE_GUIDE = 'https://app.notion.com/p/41dcc46d5f5381729e78d65cbda8605
 const LEMON_GUIDE = 'https://app.notion.com/p/41dcc46d5f5381c78c1ae061d5d9103a';
 const KYOTO_FOOD_GUIDE = 'https://app.notion.com/p/41dcc46d5f538193a9cac11c56cc0b2a';
 const KUOE_GUIDE = 'https://app.notion.com/p/41bcc46d5f538164945adecae9bd161c';
+const PORTER_KYOTO_GUIDE = 'https://app.notion.com/p/440cc46d5f53811fb52ce001ac24857e';
+const POTR_NAMBA_GUIDE = 'https://app.notion.com/p/440cc46d5f53810580dedd1582653499';
+const ANIMATE_GUIDE = 'https://app.notion.com/p/440cc46d5f53810081f2d2ebdbdb62d2';
+const KNOT_GUIDE = 'https://app.notion.com/p/440cc46d5f5381d2b042da3bf512fe7c';
+const WATCH_SQUARE_GUIDE = 'https://app.notion.com/p/440cc46d5f53819782cdf2f29041c3a3';
+const BIC_NAMBA_GUIDE = 'https://app.notion.com/p/440cc46d5f538138aeaaec8dbc11ea45';
 const DAY1_GUIDE = 'https://app.notion.com/p/41acc46d5f5381039c0ee89d7b7ab9a8';
 const DAY4_GUIDE = 'https://app.notion.com/p/41acc46d5f5381539854d900c8421e2a';
 
@@ -296,6 +308,63 @@ const DAYS = [
         map: FERRIS_MAP,
         guide: OSAKAKO_GUIDE,
       },
+      {
+        title: 'POTR NAMBA',
+        tag: '선택',
+        lines: [
+          '요시다 포터 직영 · 난바파크스 2F 그레이시아코트 북쪽 · D 에스컬레이터 옆',
+          '숙소에서 도보 약 17분 · 1.2km',
+          '평소 21:00 까지 · TANKER 재고 · 난바파크스 쿠폰 할인',
+          '01.02 다카시마야 · 다이마루 · 신사이바시 PARCO 휴업 · 난바파크스 01.02 영업 확인 필요',
+        ],
+        map: POTR_NAMBA_MAP,
+        guide: POTR_NAMBA_GUIDE,
+      },
+      {
+        title: '애니메이트 오사카 닛폰바시점',
+        tag: '선택',
+        lines: [
+          '덴덴타운 오타로드 · 숙소에서 도보 약 14분 · 1.0km',
+          'POTR NAMBA 까지 도보 약 5분 · 350m · 묶어서 가기 좋음',
+          '토일 공휴일 10:00 – 20:00 · 1층 애니메이트 카페',
+          '지난해 01.01 도 영업 · 01.02 영업 확인 필요',
+        ],
+        map: ANIMATE_MAP,
+        guide: ANIMATE_GUIDE,
+      },
+      {
+        title: 'Maker\'s Watch Knot 난바파크스',
+        tag: '선택',
+        lines: [
+          '일본 시계 브랜드 직영 · 본체와 줄을 골라 조합',
+          'POTR 와 같은 난바파크스 2F · D 에스컬레이터 건너편',
+          '21:00 까지 · 01.02 영업 확인 필요',
+        ],
+        map: KNOT_MAP,
+        guide: KNOT_GUIDE,
+      },
+      {
+        title: 'WATCH SQUARE (에디온 난바본점 8F)',
+        tag: '선택',
+        lines: [
+          '가전 양판점 안 시계 매장 · 세이코 등 대중 브랜드 · 면세',
+          '숙소에서 도보 약 10분',
+          '21:00 까지 · 01.02 영업 확인 필요',
+        ],
+        map: WATCH_SQUARE_MAP,
+        guide: WATCH_SQUARE_GUIDE,
+      },
+      {
+        title: '빅카메라 난바점',
+        tag: '선택',
+        lines: [
+          '가전 양판점 · 면세 · 주류도 저렴',
+          '숙소에서 도보 약 9분',
+          '22:00 까지 · 01.02 영업 확인 필요',
+        ],
+        map: BIC_NAMBA_MAP,
+        guide: BIC_NAMBA_GUIDE,
+      },
     ],
   },
   {
@@ -443,6 +512,18 @@ const DAYS = [
         ],
         map: KUOE_MAP,
         guide: KUOE_GUIDE,
+      },
+      {
+        title: 'PORTER EXCHANGE KYOTO',
+        tag: '선택',
+        lines: [
+          '요시다 포터 직영 · 니넨자카 끝 고다이지 남문 거리',
+          '산넨자카에서 야사카 신사 가는 길',
+          '10:00 – 19:00 (구글 지도) · 한정 PX TANKER',
+          '01.03 영업 여부 확인 필요',
+        ],
+        map: PORTER_KYOTO_MAP,
+        guide: PORTER_KYOTO_GUIDE,
       },
       {
         title: '니시키 시장 · 상점가',
