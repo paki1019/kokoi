@@ -73,6 +73,8 @@ const OSAKAKO_MAP = 'https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E
 const TEMPOZAN_MAP = 'https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E4%BF%9D%E5%B1%B1%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88%E3%83%97%E3%83%AC%E3%83%BC%E3%82%B9';
 const FERRIS_MAP = 'https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E4%BF%9D%E5%B1%B1%E5%A4%A7%E8%A6%B3%E8%A6%A7%E8%BB%8A';
 const KUROFUNE_MAP = 'https://maps.app.goo.gl/PuFcE52hLrw4FQUUA';
+const CHIBO_MAP = 'https://maps.google.com/?cid=11501133523050428879';
+const KUROMON_MAP = 'https://www.google.com/maps/search/?api=1&query=%E9%BB%92%E9%96%80%E5%B8%82%E5%A0%B4';
 const LEMON_MAP = 'https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%AE%BF%E7%84%BC%E8%82%89+%E7%89%9B%E3%81%9F%E3%82%93%E3%81%AE%E6%AA%B8%E6%AA%AC+%E5%A4%A7%E9%98%AA%E6%9C%AC%E5%BA%97';
 const TATEDACHI_MAP = 'https://www.google.com/maps/place/%EC%95%BC%ED%82%A4%ED%86%A0%EB%A6%AC+%EB%8B%A4%ED%85%8C%EB%8B%A4%EC%B9%98/data=!4m6!3m5!1s0x6000e783e98e0b29:0x6edb7e5f493ab96f!8m2!3d34.6663319!4d135.5049399!16s%2Fg%2F11s4rp39kw';
 const BEATCAFE_MAP = 'https://www.google.com/maps/place/BEAT+CAFE+MIXX/data=!4m6!3m5!1s0x6000e714bb2c4c11:0xbdabc7e616939ec0!8m2!3d34.6675741!4d135.502213!16s%2Fg%2F12qg6pp_y';
@@ -140,6 +142,7 @@ const KAIYUKAN_GUIDE = 'https://app.notion.com/p/41dcc46d5f5381daaf06efe12ec73f6
 const KAIYUKAN_MOVE_GUIDE = 'https://app.notion.com/p/41dcc46d5f53814c9918d3c59d8ec552';
 const OSAKAKO_GUIDE = 'https://app.notion.com/p/41dcc46d5f538174a61ad94e3560285e';
 const KUROFUNE_GUIDE = 'https://app.notion.com/p/41dcc46d5f5381729e78d65cbda8605e';
+const CHIBO_GUIDE = 'https://app.notion.com/p/447cc46d5f53811ba8e1d184f91968a0';
 const LEMON_GUIDE = 'https://app.notion.com/p/41dcc46d5f5381c78c1ae061d5d9103a';
 const KYOTO_FOOD_GUIDE = 'https://app.notion.com/p/41dcc46d5f538193a9cac11c56cc0b2a';
 const KUOE_GUIDE = 'https://app.notion.com/p/41bcc46d5f538164945adecae9bd161c';
@@ -175,17 +178,21 @@ const DAYS = [
       { time: '10:30', title: '간사이공항역 출발', kind: 'move', note: '난카이 공항급행 난바행 · 약 45분 · 970엔 · ICOCA 로 탑승', map: MEET_MAP, guide: CITY_GUIDE, pos: [34.4358, 135.24354], far: true, route: route('関西空港駅', '南海なんば駅') },
       { time: '11:15', title: '난카이 난바역 도착', kind: 'move', note: '숙소까지 도보 10 – 15분', map: NAMBA_MAP, guide: CITY_GUIDE, pos: [34.6634, 135.502] },
       { time: '11:30', title: '숙소 1층 짐 보관', kind: 'stay', note: '셀프 보관 · 선착순 · 캐리어 잠그기', map: STAY_MAP, guide: '#stay', pos: [34.66802, 135.50714] },
-      { time: '12:30', title: '중식', kind: 'food', note: '장어 덮밥 · Kurofune 예약 확정', meal: 'lunch' },
+      { time: '11:45', title: '도톤보리 구경', kind: 'sight', note: '선택 · 점심 전 남는 시간', map: DOTONBORI_MAP, guide: DOTONBORI_GUIDE },
+      { time: '12:30', title: '중식', kind: 'food', note: '장어 덮밥 · Kurofune 예약 확정', meal: 'lunch', map: KUROFUNE_MAP, guide: KUROFUNE_GUIDE, pos: [34.66789, 135.50359] },
       { time: '13:20', title: '닛폰바시역 출발', kind: 'move', note: '사카이스지선 → 주오선 (사카이스지혼마치 환승) · 약 25분 · 290엔', map: NIPPONBASHI_MAP, guide: KAIYUKAN_MOVE_GUIDE, pos: [34.6669, 135.5064], route: route('大阪メトロ日本橋駅', '大阪港駅') },
       { time: '13:45', title: '오사카코역 도착', kind: 'move', note: '가이유칸까지 도보 약 5분', map: OSAKAKO_MAP, guide: KAIYUKAN_MOVE_GUIDE, pos: [34.65348, 135.43379] },
       { time: '14:00', title: '가이유칸 (오사카 수족관)', kind: 'sight', note: '연초 영업 예상 (2026 실적 01.02 08:30 – 20:00 · 입장 마감 19:00) · 요금 날짜별 변동 · 날짜 지정 e티켓 권장', map: KAIYUKAN_MAP, guide: KAIYUKAN_GUIDE, pos: [34.65516, 135.42939] },
       { time: '16:30', title: '오사카코역 출발', kind: 'move', note: '주오선 → 사카이스지선 · 약 25분 · 290엔', map: OSAKAKO_MAP, guide: KAIYUKAN_MOVE_GUIDE, pos: [34.6537, 135.4341], route: route('大阪港駅', '大阪メトロ日本橋駅') },
       { time: '16:55', title: '닛폰바시역 도착', kind: 'move', note: '', map: NIPPONBASHI_MAP, guide: KAIYUKAN_MOVE_GUIDE, pos: [34.66712, 135.50668] },
       { time: '17:15', title: '숙소 체크인', kind: 'stay', note: 'BON 콘도 난바 니혼바시', map: STAY_MAP, guide: '#stay', pos: [34.66824, 135.5074] },
-      { time: '17:45', title: '근처 거리 구경', kind: 'sight', note: '후보', map: DOTONBORI_MAP, guide: DOTONBORI_GUIDE },
-      { time: '저녁', title: '석식', kind: 'food', note: '', meal: 'dinner' },
-      { time: '20:00', title: '도톤보리 · 거리 구경', kind: 'sight', note: '', map: DOTONBORI_MAP, guide: DOTONBORI_GUIDE, pos: [34.66903, 135.50157] },
-      { time: '21:00', title: '야식', kind: 'food', note: '', meal: 'night' },
+      { time: '17:30', title: '구로몬 시장', kind: 'sight', note: '선택 · 저녁 전 시간이 남으면 · 가게 대부분 17 – 18시 마감', map: KUROMON_MAP },
+      { time: '18:00', title: '석식', kind: 'food', note: '오코노미야키 · 치보 센니치마에 본점', meal: 'dinner', map: CHIBO_MAP, guide: CHIBO_GUIDE, pos: [34.66538, 135.50396] },
+      { time: '19:00', title: '빅카메라 난바점', kind: 'shop', note: '선택 · 저녁 뒤 시간이 남으면 · 22:00 까지', map: BIC_NAMBA_MAP, guide: BIC_NAMBA_GUIDE, pos: [34.66667, 135.50258] },
+      { time: '19:15', title: '애니메이트 오사카 닛폰바시점', kind: 'shop', note: '토일 공휴일 20:00 마감 · 01.02 영업 확인 필요', map: ANIMATE_MAP, guide: ANIMATE_GUIDE, pos: [34.66055, 135.50461] },
+      { time: '19:50', title: 'POTR NAMBA', kind: 'shop', note: '난바파크스 2F · 21:00 까지 · 01.02 영업 확인 필요', map: POTR_NAMBA_MAP, guide: POTR_NAMBA_GUIDE, pos: [34.66143, 135.50192] },
+      { time: '21:00', title: '도톤보리 · 거리 구경', kind: 'sight', note: '', map: DOTONBORI_MAP, guide: DOTONBORI_GUIDE, pos: [34.66903, 135.50157] },
+      { time: '22:00', title: '야식', kind: 'food', note: '', meal: 'night' },
     ],
     meals: {
       lunch: [
@@ -226,24 +233,23 @@ const DAYS = [
       ],
       dinner: [
         {
-          title: '우설 · 규탄노 레몬 오사카 본점',
-          tag: '1순위',
+          title: '오코노미야키 · 치보 센니치마에 본점',
+          tag: '확정',
           lines: [
-            '긴테쓰닛폰바시역 5번 출구 도보 1분',
-            '점심 11:00 – 15:00 · 저녁 17:00 – 21:30',
-            '두꺼운 우설 구이 정식 3,280엔 (2024년 말 기준)',
-            '예약 필요 · TableCheck 또는 전화 06-6964-8265',
-            '01.02 영업 · 예약 가능 여부 확인 필요',
+            '난바센니치마에 11-27 · NGK 옆 · 숙소에서 도보 약 9분',
+            '01.02 정상 영업 (공식) · 11:00 – 23:00 · 주문 마감 22:00',
+            '01.03 까지 정월 요금 · 서비스료 10%',
+            '1인 2,000 – 3,000엔 · 06-6643-0111 · 예약 가능 여부 확인 필요',
           ],
-          map: LEMON_MAP,
-          guide: LEMON_GUIDE,
+          map: CHIBO_MAP,
+          guide: CHIBO_GUIDE,
         },
         {
           title: '비후카츠 · 그릴 캐피탈 토요테이 난바점',
           lines: [
             '난바 다이닝 메종 7층 · 다카시마야 건물',
             '11:00 – 23:00 · 주문 마감 22:00',
-            '01.02 영업 불확실 · 다카시마야 휴업 시 함께 휴무 가능 · 전화 06-6633-2110',
+            '다카시마야 01.01 – 01.02 휴업 · 01.02 휴무 가능성 높음 · 전화 06-6633-2110',
           ],
           map: TOYOTEI_MAP,
         },
@@ -604,6 +610,20 @@ const DAYS = [
         },
       ],
       dinner: [
+        {
+          title: '우설 · 규탄노 레몬 오사카 본점',
+          tag: '후보',
+          lines: [
+            '긴테쓰닛폰바시역 5번 출구 도보 1분',
+            '점심 11:00 – 15:00 · 저녁 17:00 – 21:30',
+            '두꺼운 우설 구이 정식 3,280엔 (2024년 말 기준)',
+            '예약 필요 · TableCheck 또는 전화 06-6964-8265',
+            '01.01 – 01.03 휴무 → Day 1 에서 이동 · 01.04 예약 가능 (TableCheck)',
+            '나라 저녁 대신이면 17:30 쯤 나라에서 출발해야 함 · 예약 필요',
+          ],
+          map: LEMON_MAP,
+          guide: LEMON_GUIDE,
+        },
         {
           title: '이자카야 · 이치조 히가시무키점',
           lines: [
