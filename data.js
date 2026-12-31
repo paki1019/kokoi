@@ -175,7 +175,7 @@ const DAYS = [
       { time: '10:30', title: '간사이공항역 출발', kind: 'move', note: '난카이 공항급행 난바행 · 약 45분 · 970엔 · ICOCA 로 탑승', map: MEET_MAP, guide: CITY_GUIDE, pos: [34.4358, 135.24354], far: true, route: route('関西空港駅', '南海なんば駅') },
       { time: '11:15', title: '난카이 난바역 도착', kind: 'move', note: '숙소까지 도보 10 – 15분', map: NAMBA_MAP, guide: CITY_GUIDE, pos: [34.6634, 135.502] },
       { time: '11:30', title: '숙소 1층 짐 보관', kind: 'stay', note: '셀프 보관 · 선착순 · 캐리어 잠그기', map: STAY_MAP, guide: '#stay', pos: [34.66802, 135.50714] },
-      { time: '12:00', title: '중식', kind: 'food', note: '', meal: 'lunch' },
+      { time: '12:30', title: '중식', kind: 'food', note: '장어 덮밥 · Kurofune 예약 확정', meal: 'lunch' },
       { time: '13:20', title: '닛폰바시역 출발', kind: 'move', note: '사카이스지선 → 주오선 (사카이스지혼마치 환승) · 약 25분 · 290엔', map: NIPPONBASHI_MAP, guide: KAIYUKAN_MOVE_GUIDE, pos: [34.6669, 135.5064], route: route('大阪メトロ日本橋駅', '大阪港駅') },
       { time: '13:45', title: '오사카코역 도착', kind: 'move', note: '가이유칸까지 도보 약 5분', map: OSAKAKO_MAP, guide: KAIYUKAN_MOVE_GUIDE, pos: [34.65348, 135.43379] },
       { time: '14:00', title: '가이유칸 (오사카 수족관)', kind: 'sight', note: '연초 영업 예상 (2026 실적 01.02 08:30 – 20:00 · 입장 마감 19:00) · 요금 날짜별 변동 · 날짜 지정 e티켓 권장', map: KAIYUKAN_MAP, guide: KAIYUKAN_GUIDE, pos: [34.65516, 135.42939] },
@@ -191,14 +191,14 @@ const DAYS = [
       lunch: [
         {
           title: '장어 덮밥 · Dotonbori Kurofune',
-          tag: '1순위',
+          tag: '확정',
           lines: [
             '센니치마에 1-8-18 2층',
             '점심만 영업 · 11:00 – 14:00 또는 15:00 (표기 두 가지)',
-            '주문 마감 13:45 또는 14:30 · 13:30 전에 입장',
-            '장어 덮밥 2,700 – 3,700엔 · 국 · 디저트 포함',
-            '정기 휴무 없음 · 01.02 영업은 확인 필요',
-            '예약은 TableCheck · 전화 080-4150-2113',
+            '01.02 (토) 12:30 · 3명 예약 확정 (TableCheck · 예약자 이1)',
+            '히츠마부시 Superior (장어 1마리) × 3 · 미리 주문 · 1인 3,700엔',
+            '20분 넘게 늦으면 취소될 수 있음 · 늦으면 080-4150-2113 전화',
+            '전날 12:30 이후 취소는 100% 수수료',
           ],
           map: KUROFUNE_MAP,
           guide: KUROFUNE_GUIDE,
