@@ -778,10 +778,9 @@ const DAYS = [
     title: 'Day 4 · 귀국',
     guide: DAY4_GUIDE,
     items: [
-      { time: '10:00', title: '숙소 체크아웃 · 1층 짐 보관', kind: 'stay', note: '레이트 체크아웃 불가 · 캐리어는 1층 셀프 보관 (체크아웃 당일 가능 · 선착순 · 가득 차면 역 코인 로커)', map: STAY_MAP, guide: '#stay', pos: [34.66802, 135.50714], far: true },
-      { time: '10:05', title: '구로몬 시장', kind: 'sight', note: '아침 겸 군것질 · 10:45 쯤 마무리 · 가게마다 다름 · 01.05 부터 평소 영업 많음', map: KUROMON_MAP, guide: DAY4_GUIDE, pos: [34.66535, 135.50624], far: true },
-      { time: '10:50', title: '숙소에서 캐리어 찾기', kind: 'stay', note: '난카이 난바역까지 도보 10 – 15분', map: STAY_MAP, guide: '#stay', pos: [34.66802, 135.50714], far: true },
-      { time: '11:00', title: '도구야스지 상점가', kind: 'shop', note: '선택 · 난바역 가는 길에 지나감 · 주방용품 · 칼 · 식기 · 음식 모형 · 01.05 부터 여는 곳 많음 (상점가 공지)', map: DOGUYASUJI_MAP, guide: DAY4_GUIDE, pos: [34.66401, 135.50351], far: true },
+      { time: '10:00', title: '숙소 체크아웃', kind: 'stay', note: '캐리어 들고 출발 · 레이트 체크아웃 불가 (10:00 이후 시간당 3,000엔)', map: STAY_MAP, guide: '#stay', pos: [34.66802, 135.50714], far: true },
+      { time: '10:05', title: '구로몬 시장', kind: 'sight', note: '난바역 가는 길에 슬쩍 · 캐리어 들고 · 아침 겸 군것질 · 가게마다 다름 · 01.05 부터 평소 영업 많음', map: KUROMON_MAP, guide: DAY4_GUIDE, pos: [34.66535, 135.50624], far: true },
+      { time: '10:50', title: '도구야스지 상점가', kind: 'shop', note: '난바역 가는 길에 슬쩍 · 주방용품 · 칼 · 식기 · 음식 모형 · 01.05 부터 여는 곳 많음 (상점가 공지)', map: DOGUYASUJI_MAP, guide: DAY4_GUIDE, pos: [34.66401, 135.50351], far: true },
       { time: '11:23', title: '난카이 난바역 출발', kind: 'move', note: '공항급행 · 6번선 · 환승 없음 · 약 40분 · 820엔 · 다음 열차 11:38', map: NAMBA_MAP, guide: RINKU_GUIDE, pos: [34.66340, 135.50200], far: true, route: route('南海なんば駅', 'りんくうタウン駅') },
       { time: '12:02', title: '린쿠타운역 도착', kind: 'move', note: '', map: RINKU_STATION_MAP, guide: RINKU_GUIDE, pos: [34.41075, 135.29966] },
       { time: '12:10', title: '점심 · 린쿠 프리미엄 아울렛', kind: 'shop', note: '역에서 도보 약 6분 · 매장 10:00 – 20:00 · 레스토랑 11:00 – 21:00 (공식)', meal: 'lunch', map: OUTLET_MAP, guide: OUTLET_GUIDE, pos: [34.40811, 135.29506] },
