@@ -74,6 +74,7 @@ const TEMPOZAN_MAP = 'https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%
 const FERRIS_MAP = 'https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E4%BF%9D%E5%B1%B1%E5%A4%A7%E8%A6%B3%E8%A6%A7%E8%BB%8A';
 const KUROFUNE_MAP = 'https://maps.app.goo.gl/PuFcE52hLrw4FQUUA';
 const CHIBO_MAP = 'https://maps.google.com/?cid=11501133523050428879';
+const DOGUYASUJI_MAP = 'https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E6%97%A5%E5%89%8D%E9%81%93%E5%85%B7%E5%B1%8B%E7%AD%8B%E5%95%86%E5%BA%97%E8%A1%97';
 const KUROMON_MAP = 'https://www.google.com/maps/search/?api=1&query=%E9%BB%92%E9%96%80%E5%B8%82%E5%A0%B4';
 const TATEDACHI_MAP = 'https://www.google.com/maps/place/%EC%95%BC%ED%82%A4%ED%86%A0%EB%A6%AC+%EB%8B%A4%ED%85%8C%EB%8B%A4%EC%B9%98/data=!4m6!3m5!1s0x6000e783e98e0b29:0x6edb7e5f493ab96f!8m2!3d34.6663319!4d135.5049399!16s%2Fg%2F11s4rp39kw';
 const BEATCAFE_MAP = 'https://www.google.com/maps/place/BEAT+CAFE+MIXX/data=!4m6!3m5!1s0x6000e714bb2c4c11:0xbdabc7e616939ec0!8m2!3d34.6675741!4d135.502213!16s%2Fg%2F12qg6pp_y';
@@ -777,12 +778,15 @@ const DAYS = [
     title: 'Day 4 · 귀국',
     guide: DAY4_GUIDE,
     items: [
-      { time: '10:00', title: '숙소 체크아웃', kind: 'stay', note: '', guide: '#stay', pos: [34.66802, 135.50714], far: true },
-      { time: '10:30', title: '난카이 난바역 출발', kind: 'move', note: '공항급행 · 환승 없음 · 약 40분 · 820엔', map: NAMBA_MAP, guide: RINKU_GUIDE, pos: [34.66340, 135.50200], far: true, route: route('南海なんば駅', 'りんくうタウン駅') },
-      { time: '11:10', title: '린쿠타운역 도착', kind: 'move', note: '', map: RINKU_STATION_MAP, guide: RINKU_GUIDE, pos: [34.41075, 135.29966] },
-      { time: '11:30', title: '점심 · 린쿠 프리미엄 아울렛', kind: 'shop', note: '역에서 도보 약 6분 · 10:00 – 20:00', meal: 'lunch', map: OUTLET_MAP, guide: OUTLET_GUIDE, pos: [34.40811, 135.29506] },
-      { time: '13:00', title: '돈키호테 린쿠점', kind: 'shop', note: '역에서 도보 약 5분', map: DONKI_MAP, guide: DONKI_GUIDE, pos: [34.40769, 135.29848] },
-      { time: '14:00', title: '센슈노유 온천', kind: 'sight', note: '수건 대여 100엔 · 목욕 수건 200엔', map: ONSEN_MAP, guide: ONSEN_GUIDE, pos: [34.41501, 135.29838] },
+      { time: '10:00', title: '숙소 체크아웃 · 1층 짐 보관', kind: 'stay', note: '레이트 체크아웃 불가 · 캐리어는 1층 셀프 보관 (체크아웃 당일 가능 · 선착순 · 가득 차면 역 코인 로커)', map: STAY_MAP, guide: '#stay', pos: [34.66802, 135.50714], far: true },
+      { time: '10:05', title: '구로몬 시장', kind: 'sight', note: '아침 겸 군것질 · 가게마다 다름 · 01.05 부터 평소 영업 많음', map: KUROMON_MAP, guide: DAY4_GUIDE, pos: [34.66535, 135.50624], far: true },
+      { time: '11:00', title: '도구야스지 상점가', kind: 'shop', note: '주방용품 · 칼 · 식기 · 음식 모형 · 가게마다 다름 · 01.05 부터 여는 곳 많음 (상점가 공지)', map: DOGUYASUJI_MAP, guide: DAY4_GUIDE, pos: [34.66401, 135.50351], far: true },
+      { time: '11:50', title: '숙소에서 캐리어 찾기', kind: 'stay', note: '난카이 난바역까지 도보 10 – 15분', map: STAY_MAP, guide: '#stay', pos: [34.66802, 135.50714], far: true },
+      { time: '12:23', title: '난카이 난바역 출발', kind: 'move', note: '공항급행 · 6번선 · 환승 없음 · 약 40분 · 820엔 · 다음 열차 12:38', map: NAMBA_MAP, guide: RINKU_GUIDE, pos: [34.66340, 135.50200], far: true, route: route('南海なんば駅', 'りんくうタウン駅') },
+      { time: '13:02', title: '린쿠타운역 도착', kind: 'move', note: '', map: RINKU_STATION_MAP, guide: RINKU_GUIDE, pos: [34.41075, 135.29966] },
+      { time: '13:10', title: '점심 · 린쿠 프리미엄 아울렛', kind: 'shop', note: '역에서 도보 약 6분 · 매장 10:00 – 20:00 · 레스토랑 11:00 – 21:00 (공식)', meal: 'lunch', map: OUTLET_MAP, guide: OUTLET_GUIDE, pos: [34.40811, 135.29506] },
+      { time: '14:30', title: '돈키호테 린쿠점', kind: 'shop', note: '역에서 도보 약 5분 · 09:00 – 익일 01:00', map: DONKI_MAP, guide: DONKI_GUIDE, pos: [34.40769, 135.29848] },
+      { time: '15:15', title: '센슈노유 온천', kind: 'sight', note: '16:40 쯤 나와서 역으로 · 01.05 는 평일 요금 · 수건 대여 100엔 · 목욕 수건 200엔 · 캐리어 프런트 보관 500엔', map: ONSEN_MAP, guide: ONSEN_GUIDE, pos: [34.41501, 135.29838] },
       { time: '16:55', title: '린쿠타운역 출발', kind: 'move', note: 'JR 간쿠 쾌속 · 2번선 · 5분 · 370엔 (ICOCA) · 놓치면 난카이 17:08 (1번선)', map: RINKU_STATION_MAP, guide: RINKU_GUIDE, pos: [34.41095, 135.29992], route: route('りんくうタウン駅', '関西空港駅') },
       { time: '17:00', title: '간사이공항역 도착', kind: 'move', note: 'JR 3 · 4번선', map: MEET_MAP, guide: RINKU_GUIDE, pos: [34.43580, 135.24354], far: true },
       { time: '17:00', title: '개찰구 앞 해산', kind: 'meet', note: 'JR 개찰구 (난카이 개찰구 바로 옆) · 코2 는 걸어서 T1 · 코1 이1 은 에어로플라자 1층 셔틀로 T2 (7 – 9분) → 17:20 카운터 오픈', map: MEET_MAP },
