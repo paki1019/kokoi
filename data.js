@@ -194,7 +194,7 @@ const DAYS = [
       { time: '17:15', title: '숙소 체크인', kind: 'stay', note: 'BON 콘도 난바 니혼바시', map: STAY_MAP, guide: '#stay', pos: [34.66824, 135.5074] },
       { time: '17:30', title: '구로몬 시장', kind: 'sight', note: '선택 · 저녁 전 시간이 남으면 · 가게 대부분 17 – 18시 마감', map: KUROMON_MAP },
       { time: '18:00', title: '석식', kind: 'food', note: '오코노미야키 · 치보 센니치마에 본점', meal: 'dinner', map: CHIBO_MAP, guide: CHIBO_GUIDE, pos: [34.66538, 135.50396] },
-      { time: '19:00', title: '빅카메라 난바점', kind: 'shop', note: '선택 · 저녁 뒤 시간이 남으면 · 22:00 까지', map: BIC_NAMBA_MAP, guide: BIC_NAMBA_GUIDE, pos: [34.66667, 135.50258] },
+      { time: '19:00', title: '빅카메라 난바점', kind: 'shop', note: '선택 · 저녁 뒤 시간이 남으면 · 01.02 10:00 – 21:00 (공식 X)', map: BIC_NAMBA_MAP, guide: BIC_NAMBA_GUIDE, pos: [34.66667, 135.50258] },
       { time: '19:15', title: '애니메이트 오사카 닛폰바시점', kind: 'shop', note: '01.02 영업 10:00 – 20:00 (공식 확인)', map: ANIMATE_MAP, guide: ANIMATE_GUIDE, pos: [34.66055, 135.50461] },
       { time: '19:50', title: 'POTR NAMBA', kind: 'shop', note: '난바파크스 2F · 01.02 영업 10:00 – 21:00 (공식 확인)', map: POTR_NAMBA_MAP, guide: POTR_NAMBA_GUIDE, pos: [34.66143, 135.50192] },
       { time: '21:00', title: '도톤보리 · 거리 구경', kind: 'sight', note: '', map: DOTONBORI_MAP, guide: DOTONBORI_GUIDE, pos: [34.66903, 135.50157] },
@@ -245,7 +245,7 @@ const DAYS = [
             '난바센니치마에 11-27 · NGK 옆 · 숙소에서 도보 약 9분',
             '01.02 정상 영업 (공식) · 11:00 – 23:00 · 주문 마감 22:00',
             '01.03 까지 정월 요금 · 서비스료 10%',
-            '1인 2,000 – 3,000엔 · 06-6643-0111 · 예약 가능 여부 확인 필요',
+            '1인 2,000 – 3,000엔 · 01.02 온라인 예약 불가 → 예약 없이 방문 · 06-6643-0111',
           ],
           map: CHIBO_MAP,
           guide: CHIBO_GUIDE,
@@ -372,7 +372,7 @@ const DAYS = [
         lines: [
           '가전 양판점 · 면세 · 주류도 저렴',
           '숙소에서 도보 약 9분',
-          '22:00 까지 · 01.02 영업 확인 필요',
+          '평소 22:00 까지 · 01.02 는 10:00 – 21:00 (공식 X 공지)',
         ],
         map: BIC_NAMBA_MAP,
         guide: BIC_NAMBA_GUIDE,
@@ -394,7 +394,7 @@ const DAYS = [
       { time: '12:00', title: '중식', kind: 'food', note: '와규 덮밥 · 니쿠니 · 예약 확정 · 한큐 아라시야마역 도보 2분', meal: 'lunch', map: NIKUNI_MAP, guide: NIKUNI_GUIDE, pos: [35.01006, 135.68259] },
       { time: '13:00', title: '한큐 아라시야마역 출발', kind: 'move', note: '가쓰라 환승 · 약 20분 · 240엔', map: HANKYU_ARASHIYAMA_MAP, guide: KYOTO_MOVE_GUIDE, route: route('阪急嵐山駅', '京都河原町駅') },
       { time: '13:20', title: '교토가와라마치역 도착', kind: 'move', note: '', map: KAWARAMACHI_MAP, guide: KYOTO_MOVE_GUIDE, pos: [35.00376, 135.76961] },
-      { time: '13:30', title: '가와라마치에서 시버스 탑승', kind: 'move', note: '기요미즈데라 방향 · 207 · 84 · 46 · 205 등', map: KAWARAMACHI_MAP, guide: KYOTO_MOVE_GUIDE, route: route('京都河原町駅', '清水寺') },
+      { time: '13:30', title: '가와라마치에서 시버스 탑승', kind: 'move', note: '기요미즈데라 방향 · 207 · 84 · 46 · 205 등 · 정월이라 만원일 수 있음 · 옵션: 택시 약 10분 · 3명 1인 400 – 600엔 (추정) · 뒷문은 자동 · 고조자카 부근 하차 가능', map: KAWARAMACHI_MAP, guide: KYOTO_MOVE_GUIDE, route: route('京都河原町駅', '清水寺') },
       { time: '14:00', title: '기요미즈데라', kind: 'sight', note: '06:00 – 18:00 · 성인 500엔', map: KIYOMIZU_MAP, guide: KIYOMIZU_GUIDE, pos: [34.99430, 135.78444] },
       { time: '15:00', title: '포터 스탠드 교토', kind: 'shop', note: '니오몬에서 도보 3분 · 01.02 부터 평소 영업 10:00 – 19:00 (공식)', map: PORTER_STAND_KYOTO_MAP, guide: KYOTO_GUIDE, pos: [34.99639, 135.78094] },
       { time: '15:15', title: '산넨자카 · 니넨자카', kind: 'sight', note: '내리막 도보', map: SANNENZAKA_MAP, guide: SANNENZAKA_GUIDE, pos: [34.99753, 135.78106] },
@@ -488,7 +488,7 @@ const DAYS = [
     info: [
       {
         title: '도게츠교 · 대나무숲',
-        tag: '초안',
+        tag: '확정',
         lines: [
           '아라시야마 산책 코스 · 무료',
           '토롯코 열차 · 호즈강 뱃놀이는 01.03 운휴',
@@ -498,7 +498,7 @@ const DAYS = [
       },
       {
         title: '텐류지 소겐치 정원',
-        tag: '초안',
+        tag: '확정',
         lines: [
           '08:30 – 17:00 · 접수 16:50 까지',
           '정원 500엔 · 제당 포함 +300엔',
@@ -509,7 +509,7 @@ const DAYS = [
       },
       {
         title: '기요미즈데라',
-        tag: '초안',
+        tag: '확정',
         lines: [
           '가와라마치에서 시버스 · 걷기엔 멂',
           '06:00 – 18:00',
@@ -520,7 +520,7 @@ const DAYS = [
       },
       {
         title: '산넨자카 · 니넨자카',
-        tag: '초안',
+        tag: '확정',
         lines: [
           '기요미즈데라에서 야사카 신사 쪽으로 내려가는 돌길',
         ],
@@ -529,7 +529,7 @@ const DAYS = [
       },
       {
         title: '야사카 신사 · 기온 하나미코지',
-        tag: '초안',
+        tag: '확정',
         lines: [
           '하나미코지 메인 거리는 통행 · 촬영 가능',
           '옆 골목 돌길은 사도 · 출입 · 촬영 금지 (벌금 1만엔 표지)',
@@ -561,7 +561,7 @@ const DAYS = [
       },
       {
         title: '니시키 시장 · 상점가',
-        tag: '초안',
+        tag: '선택',
         lines: [
           '니시키 시장 · 신쿄고쿠 · 데라마치 상점가가 붙어 있음',
           '01.01 – 01.03 은 쉬는 점포 많음',
@@ -610,16 +610,16 @@ const DAYS = [
     guide: NARA_GUIDE,
     items: [
       { time: '09:00', title: '숙소 출발', kind: 'stay', note: '' },
-      { time: '09:15', title: '긴테쓰닛폰바시역 출발', kind: 'move', note: '쾌속급행 · 급행 · 환승 없음 · 약 40분 · 680엔', map: KINTETSU_NIPPONBASHI_MAP, guide: NARA_MOVE_GUIDE, pos: [34.66691, 135.50570], far: true, route: route('近鉄日本橋駅', '近鉄奈良駅') },
-      { time: '09:55', title: '긴테쓰나라역 도착', kind: 'move', note: '', map: KINTETSU_NARA_MAP, guide: NARA_MOVE_GUIDE, pos: [34.68435, 135.82690] },
+      { time: '09:13', title: '긴테쓰닛폰바시역 출발', kind: 'move', note: '쾌속급행 긴테쓰나라행 · 1번선 · 환승 없음 · 37분 · 680엔 · 다음 09:23', map: KINTETSU_NIPPONBASHI_MAP, guide: NARA_MOVE_GUIDE, pos: [34.66691, 135.50570], far: true, route: route('近鉄日本橋駅', '近鉄奈良駅') },
+      { time: '09:50', title: '긴테쓰나라역 도착', kind: 'move', note: '', map: KINTETSU_NARA_MAP, guide: NARA_MOVE_GUIDE, pos: [34.68435, 135.82690] },
       { time: '10:00', title: '고후쿠지', kind: 'sight', note: '역에서 도보 5분 · 경내 무료 · 오층탑 수리 중 · 01.01 – 01.07 중금당 길상천상 특별 공개 500엔 · 10:45 출발', map: KOFUKUJI_MAP, guide: KOFUKUJI_GUIDE, pos: [34.68297, 135.83187] },
       { time: '11:00', title: '중식', kind: 'food', note: '가마메시 · 시즈카 공원점 · 예약 불가 → 개점 시각 도착 · 고후쿠지에서 도보 12분 · 줄이 길면 Plan B', meal: 'lunch', map: SHIZUKA_MAP, guide: NARA_GUIDE, pos: [34.68435, 135.83694] },
       { time: '12:00', title: '나라공원 · 사슴', kind: 'sight', note: '시즈카 → 도다이지 가는 길', map: NARA_PARK_MAP, guide: NARA_PARK_GUIDE, pos: [34.68380, 135.83650] },
       { time: '12:30', title: '도다이지 대불전', kind: 'sight', note: '08:00 – 17:00 · 성인 800엔 · 현금만', map: TODAIJI_MAP, guide: TODAIJI_GUIDE, pos: [34.68899, 135.83982] },
       { time: '13:45', title: '가스가타이샤', kind: 'sight', note: '일반 참배 무료 · 본전 특별 참배는 12.20 – 01.07 불가 (공식) · 국보전 10:00 – 17:00 700엔', map: KASUGA_MAP, guide: KASUGA_GUIDE, pos: [34.68140, 135.84830] },
       { time: '15:00', title: '나라마치 산책 · 카페', kind: 'sight', note: '17:15 쯤 마무리', map: NARAMACHI_MAP, guide: NARAMACHI_GUIDE, pos: [34.67800, 135.82950] },
-      { time: '17:30', title: '긴테쓰나라역 출발', kind: 'move', note: '쾌속급행 · 급행 · 약 40분 · 680엔', map: KINTETSU_NARA_MAP, guide: NARA_MOVE_GUIDE, pos: [34.68455, 135.82715], route: route('近鉄奈良駅', '近鉄日本橋駅') },
-      { time: '18:10', title: '긴테쓰닛폰바시역 도착', kind: 'move', note: '후지모토까지 도보 약 7분', map: KINTETSU_NIPPONBASHI_MAP, guide: NARA_MOVE_GUIDE, pos: [34.66710, 135.50595], far: true },
+      { time: '17:31', title: '긴테쓰나라역 출발', kind: 'move', note: '쾌속급행 고베산노미야행 · 1번선 · 35분 · 680엔 · 앞차 17:21 급행 (18:00 도착)', map: KINTETSU_NARA_MAP, guide: NARA_MOVE_GUIDE, pos: [34.68455, 135.82715], route: route('近鉄奈良駅', '近鉄日本橋駅') },
+      { time: '18:06', title: '긴테쓰닛폰바시역 도착', kind: 'move', note: '후지모토까지 도보 약 7분', map: KINTETSU_NIPPONBASHI_MAP, guide: NARA_MOVE_GUIDE, pos: [34.66710, 135.50595], far: true },
       { time: '18:30', title: '석식', kind: 'food', note: '야키니쿠 · 후지모토 신사이바시점 · 예약 확정', meal: 'dinner', map: FUJIMOTO_MAP, guide: FUJIMOTO_GUIDE, pos: [34.66981, 135.50529] },
       { time: '21:00', title: '야식 · 난바', kind: 'food', note: '', meal: 'night' },
     ],
@@ -719,7 +719,7 @@ const DAYS = [
     info: [
       {
         title: '나라공원 · 사슴',
-        tag: '초안',
+        tag: '확정',
         lines: [
           '긴테쓰나라역에서 도보 약 8분',
         ],
@@ -728,7 +728,7 @@ const DAYS = [
       },
       {
         title: '고후쿠지',
-        tag: '초안',
+        tag: '확정',
         lines: [
           '긴테쓰나라역에서 도보 5 – 10분',
           '오층탑은 대규모 수리 중 (2030년대까지) · 가림막',
@@ -740,7 +740,7 @@ const DAYS = [
       },
       {
         title: '도다이지 대불전',
-        tag: '초안',
+        tag: '확정',
         lines: [
           '긴테쓰나라역에서 도보 약 20분',
           '08:00 – 17:00 (11 – 3월) · 무휴',
@@ -751,7 +751,7 @@ const DAYS = [
       },
       {
         title: '가스가타이샤',
-        tag: '초안',
+        tag: '확정',
         lines: [
           '긴테쓰나라역에서 도보 약 25분',
           '일반 참배 무료 · 07:00 – 17:00 (11 – 2월)',
@@ -762,7 +762,7 @@ const DAYS = [
       },
       {
         title: '나라마치',
-        tag: '초안',
+        tag: '확정',
         lines: [
           '옛 거리 산책 · 카페',
           '연초 휴무 점포 있을 수 있음',
