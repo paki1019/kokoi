@@ -148,6 +148,7 @@ const FUJIMOTO_GUIDE = 'https://app.notion.com/p/447cc46d5f53819180cfe3c42db1910
 const KYOTO_FOOD_GUIDE = 'https://app.notion.com/p/41dcc46d5f538193a9cac11c56cc0b2a';
 const NIKUNI_MAP = 'https://maps.google.com/?cid=10581829155452246132';
 const NIKUNI_GUIDE = 'https://app.notion.com/p/447cc46d5f53819fbfc9e618fa692431';
+const BOOKING_GUIDE = 'https://app.notion.com/p/447cc46d5f5381c0909fe9c1864ae713';
 const SUGITAMA_MAP = 'https://www.google.com/maps/search/?api=1&query=%E9%AE%A8%E3%83%BB%E9%85%92%E3%83%BB%E8%82%B4+%E6%9D%89%E7%8E%89+%E4%BA%AC%E9%83%BD%E6%B2%B3%E5%8E%9F%E7%94%BA';
 const HISAGO_MAP = 'https://www.google.com/maps/search/?api=1&query=%E3%81%B2%E3%81%95%E3%81%94%E5%AF%BF%E3%81%97+%E6%B2%B3%E5%8E%9F%E7%94%BA%E6%9C%AC%E5%BA%97';
 const MORIMORI_MAP = 'https://www.google.com/maps/search/?api=1&query=%E3%82%82%E3%82%8A%E3%82%82%E3%82%8A%E5%AF%BF%E3%81%97+%E5%9B%9B%E6%9D%A1%E6%B2%B3%E5%8E%9F%E7%94%BA%E5%BA%97';
@@ -185,7 +186,7 @@ const DAYS = [
       { time: '11:15', title: '난카이 난바역 도착', kind: 'move', note: '숙소까지 도보 10 – 15분', map: NAMBA_MAP, guide: CITY_GUIDE, pos: [34.6634, 135.502] },
       { time: '11:30', title: '숙소 1층 짐 보관', kind: 'stay', note: '셀프 보관 · 선착순 · 캐리어 잠그기', map: STAY_MAP, guide: '#stay', pos: [34.66802, 135.50714] },
       { time: '11:45', title: '도톤보리 구경', kind: 'sight', note: '선택 · 점심 전 남는 시간', map: DOTONBORI_MAP, guide: DOTONBORI_GUIDE },
-      { time: '12:30', title: '중식', kind: 'food', note: '장어 덮밥 · Kurofune 예약 확정', meal: 'lunch', map: KUROFUNE_MAP, guide: KUROFUNE_GUIDE, pos: [34.66789, 135.50359] },
+      { time: '12:30', title: '중식', kind: 'food', note: '장어 덮밥 · Kurofune 예약 확정', meal: 'lunch', map: KUROFUNE_MAP, guide: KUROFUNE_GUIDE, book: BOOKING_GUIDE, pos: [34.66789, 135.50359] },
       { time: '13:20', title: '닛폰바시역 출발', kind: 'move', note: '사카이스지선 → 주오선 (사카이스지혼마치 환승) · 약 25분 · 290엔', map: NIPPONBASHI_MAP, guide: KAIYUKAN_MOVE_GUIDE, pos: [34.6669, 135.5064], route: route('大阪メトロ日本橋駅', '大阪港駅') },
       { time: '13:45', title: '오사카코역 도착', kind: 'move', note: '가이유칸까지 도보 약 5분', map: OSAKAKO_MAP, guide: KAIYUKAN_MOVE_GUIDE, pos: [34.65348, 135.43379] },
       { time: '14:15', title: '가이유칸 (오사카 수족관)', kind: 'sight', note: 'e티켓 14:15 입장 (15분 단위) · 16:00 쯤 관람 마무리 · 01.02 08:30 – 20:00 · 성인 3,200엔 · 재입관 불가', map: KAIYUKAN_MAP, guide: KAIYUKAN_GUIDE, pos: [34.65516, 135.42939] },
@@ -215,6 +216,7 @@ const DAYS = [
           ],
           map: KUROFUNE_MAP,
           guide: KUROFUNE_GUIDE,
+          book: BOOKING_GUIDE,
         },
         {
           title: '돈카츠 샤브샤브 · 아라타',
@@ -391,7 +393,7 @@ const DAYS = [
       { time: '09:20', title: '도게츠교', kind: 'sight', note: '아라시야마', map: TOGETSU_MAP, guide: ARASHIYAMA_GUIDE, pos: [35.01287, 135.67776] },
       { time: '09:50', title: '텐류지 소겐치 정원', kind: 'sight', note: '08:30 – 17:00 · 정원 500엔', map: TENRYUJI_MAP, guide: TENRYUJI_GUIDE, pos: [35.01622, 135.67294] },
       { time: '10:50', title: '대나무숲 (치쿠린)', kind: 'sight', note: '11:30 쯤 출발 → 니쿠니까지 도보 약 22분', map: CHIKURIN_MAP, guide: ARASHIYAMA_GUIDE, pos: [35.0170, 135.6717] },
-      { time: '12:00', title: '중식', kind: 'food', note: '와규 덮밥 · 니쿠니 · 예약 확정 · 한큐 아라시야마역 도보 2분', meal: 'lunch', map: NIKUNI_MAP, guide: NIKUNI_GUIDE, pos: [35.01006, 135.68259] },
+      { time: '12:00', title: '중식', kind: 'food', note: '와규 덮밥 · 니쿠니 · 예약 확정 · 한큐 아라시야마역 도보 2분', meal: 'lunch', map: NIKUNI_MAP, guide: NIKUNI_GUIDE, book: BOOKING_GUIDE, pos: [35.01006, 135.68259] },
       { time: '13:00', title: '한큐 아라시야마역 출발', kind: 'move', note: '가쓰라 환승 · 약 20분 · 240엔', map: HANKYU_ARASHIYAMA_MAP, guide: KYOTO_MOVE_GUIDE, route: route('阪急嵐山駅', '京都河原町駅') },
       { time: '13:20', title: '교토가와라마치역 도착', kind: 'move', note: '', map: KAWARAMACHI_MAP, guide: KYOTO_MOVE_GUIDE, pos: [35.00376, 135.76961] },
       { time: '13:30', title: '가와라마치에서 시버스 탑승', kind: 'move', note: '기요미즈데라 방향 · 207 · 84 · 46 · 205 등 · 정월이라 만원일 수 있음 · 옵션: 택시 약 10분 · 3명 1인 400 – 600엔 (추정) · 뒷문은 자동 · 고조자카 부근 하차 가능', map: KAWARAMACHI_MAP, guide: KYOTO_MOVE_GUIDE, route: route('京都河原町駅', '清水寺') },
@@ -419,6 +421,7 @@ const DAYS = [
           ],
           map: NIKUNI_MAP,
           guide: NIKUNI_GUIDE,
+          book: BOOKING_GUIDE,
         },
       ],
       dinner: [
@@ -620,7 +623,7 @@ const DAYS = [
       { time: '15:00', title: '나라마치 산책 · 카페', kind: 'sight', note: '17:15 쯤 마무리', map: NARAMACHI_MAP, guide: NARAMACHI_GUIDE, pos: [34.67800, 135.82950] },
       { time: '17:31', title: '긴테쓰나라역 출발', kind: 'move', note: '쾌속급행 고베산노미야행 · 1번선 · 35분 · 680엔 · 앞차 17:21 급행 (18:00 도착)', map: KINTETSU_NARA_MAP, guide: NARA_MOVE_GUIDE, pos: [34.68455, 135.82715], route: route('近鉄奈良駅', '近鉄日本橋駅') },
       { time: '18:06', title: '긴테쓰닛폰바시역 도착', kind: 'move', note: '후지모토까지 도보 약 7분', map: KINTETSU_NIPPONBASHI_MAP, guide: NARA_MOVE_GUIDE, pos: [34.66710, 135.50595], far: true },
-      { time: '18:30', title: '석식', kind: 'food', note: '야키니쿠 · 후지모토 신사이바시점 · 예약 확정', meal: 'dinner', map: FUJIMOTO_MAP, guide: FUJIMOTO_GUIDE, pos: [34.66981, 135.50529] },
+      { time: '18:30', title: '석식', kind: 'food', note: '야키니쿠 · 후지모토 신사이바시점 · 예약 확정', meal: 'dinner', map: FUJIMOTO_MAP, guide: FUJIMOTO_GUIDE, book: BOOKING_GUIDE, pos: [34.66981, 135.50529] },
       { time: '21:00', title: '야식 · 난바', kind: 'food', note: '', meal: 'night' },
     ],
     meals: {
@@ -671,6 +674,7 @@ const DAYS = [
           ],
           map: FUJIMOTO_MAP,
           guide: FUJIMOTO_GUIDE,
+          book: BOOKING_GUIDE,
         },
         {
           title: '이자카야 · 이치조 히가시무키점',

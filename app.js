@@ -217,6 +217,7 @@ function placeHtml(p) {
               <span class="links">
                 ${p.map ? `<a href="${esc(p.map)}" target="_blank" rel="noopener" aria-label="지도" title="지도">📍</a>` : ''}
                 ${p.guide ? `<a href="${esc(p.guide)}" target="_blank" rel="noopener" aria-label="가이드" title="가이드">📖</a>` : ''}
+                ${p.book ? `<a href="${esc(p.book)}" target="_blank" rel="noopener" aria-label="예약 정보" title="예약 정보">🎫</a>` : ''}
               </span>
             </summary>
             <ul class="guide">${p.lines.map((l) => `<li>${esc(l)}</li>`).join('')}</ul>
@@ -254,10 +255,11 @@ function renderDays() {
                 ${it.who || it.note ? `<small>${esc([it.who && it.who.join(' · '), it.note].filter(Boolean).join(' · '))}</small>` : ''}
                 ${it.meal ? `<button class="meal-jump" type="button" data-target="${id}-${it.meal}">${d.meals[it.meal].length ? `후보 ${d.meals[it.meal].length}곳` : '후보 미정'} ↓</button>` : ''}
               </div>
-              ${it.map || it.guide ? `<div class="links">
+              ${it.map || it.guide || it.book ? `<div class="links">
                 <span class="links__items" hidden>
                   ${it.map ? `<a href="${esc(it.map)}" target="_blank" rel="noopener" aria-label="지도" title="지도">📍</a>` : ''}
                   ${it.guide ? `<a href="${esc(it.guide)}"${it.guide.startsWith('#') ? '' : ' target="_blank" rel="noopener"'} aria-label="가이드" title="가이드">📖</a>` : ''}
+                  ${it.book ? `<a href="${esc(it.book)}" target="_blank" rel="noopener" aria-label="예약 정보" title="예약 정보">🎫</a>` : ''}
                   ${it.route ? `<a href="${esc(it.route)}" target="_blank" rel="noopener" aria-label="구글 경로" title="구글 경로">🧭</a>` : ''}
                 </span>
                 <button class="more" type="button" aria-expanded="false" aria-label="지도 · 가이드 열기">⋯</button>
