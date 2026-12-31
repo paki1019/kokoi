@@ -57,7 +57,7 @@ const BIC_NAMBA_MAP = 'https://www.google.com/maps/search/?api=1&query=%E3%83%93
 const ANIMATE_MAP = 'https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%A4%E3%83%88%E5%A4%A7%E9%98%AA%E6%97%A5%E6%9C%AC%E6%A9%8B';
 const POTR_NAMBA_MAP = 'https://www.google.com/maps/search/?api=1&query=POTR+NAMBA';
 const PORTER_KYOTO_MAP = 'https://www.google.com/maps/search/?api=1&query=PORTER+EXCHANGE+KYOTO';
-const KUOE_MAP = 'https://www.google.com/maps/search/?api=1&query=KUOE+KYOTO+%E6%9C%AC%E5%BA%97+%E5%AF%BA%E7%94%BA%E9%80%9A%E4%B8%89%E6%9D%A1';
+const PORTER_STAND_KYOTO_MAP = 'https://www.google.com/maps/search/?api=1&query=PORTER+STAND+KYOTO';
 const NISHIKI_MAP = 'https://www.google.com/maps/search/?api=1&query=%E9%8C%A6%E5%B8%82%E5%A0%B4';
 const GIONSHIJO_MAP = 'https://www.google.com/maps/search/?api=1&query=%E4%BA%AC%E9%98%AA+%E7%A5%87%E5%9C%92%E5%9B%9B%E6%9D%A1%E9%A7%85';
 const DOTONBORI_MAP = 'https://www.google.com/maps/search/?api=1&query=%E9%81%93%E9%A0%93%E5%A0%80';
@@ -150,7 +150,6 @@ const NIKUNI_GUIDE = 'https://app.notion.com/p/447cc46d5f53819fbfc9e618fa692431'
 const SUGITAMA_MAP = 'https://www.google.com/maps/search/?api=1&query=%E9%AE%A8%E3%83%BB%E9%85%92%E3%83%BB%E8%82%B4+%E6%9D%89%E7%8E%89+%E4%BA%AC%E9%83%BD%E6%B2%B3%E5%8E%9F%E7%94%BA';
 const HISAGO_MAP = 'https://www.google.com/maps/search/?api=1&query=%E3%81%B2%E3%81%95%E3%81%94%E5%AF%BF%E3%81%97+%E6%B2%B3%E5%8E%9F%E7%94%BA%E6%9C%AC%E5%BA%97';
 const MORIMORI_MAP = 'https://www.google.com/maps/search/?api=1&query=%E3%82%82%E3%82%8A%E3%82%82%E3%82%8A%E5%AF%BF%E3%81%97+%E5%9B%9B%E6%9D%A1%E6%B2%B3%E5%8E%9F%E7%94%BA%E5%BA%97';
-const KUOE_GUIDE = 'https://app.notion.com/p/41bcc46d5f538164945adecae9bd161c';
 const PORTER_KYOTO_GUIDE = 'https://app.notion.com/p/440cc46d5f53811fb52ce001ac24857e';
 const POTR_NAMBA_GUIDE = 'https://app.notion.com/p/440cc46d5f53810580dedd1582653499';
 const ANIMATE_GUIDE = 'https://app.notion.com/p/440cc46d5f53810081f2d2ebdbdb62d2';
@@ -395,11 +394,12 @@ const DAYS = [
       { time: '13:20', title: '교토가와라마치역 도착', kind: 'move', note: '', map: KAWARAMACHI_MAP, guide: KYOTO_MOVE_GUIDE, pos: [35.00376, 135.76961] },
       { time: '13:30', title: '가와라마치에서 시버스 탑승', kind: 'move', note: '기요미즈데라 방향 · 207 · 84 · 46 · 205 등', map: KAWARAMACHI_MAP, guide: KYOTO_MOVE_GUIDE, route: route('京都河原町駅', '清水寺') },
       { time: '14:00', title: '기요미즈데라', kind: 'sight', note: '06:00 – 18:00 · 성인 500엔', map: KIYOMIZU_MAP, guide: KIYOMIZU_GUIDE, pos: [34.99430, 135.78444] },
+      { time: '15:00', title: '포터 스탠드 교토', kind: 'shop', note: '니오몬에서 도보 3분 · 01.02 부터 평소 영업 10:00 – 19:00 (공식)', map: PORTER_STAND_KYOTO_MAP, guide: KYOTO_GUIDE, pos: [34.99639, 135.78094] },
       { time: '15:15', title: '산넨자카 · 니넨자카', kind: 'sight', note: '내리막 도보', map: SANNENZAKA_MAP, guide: SANNENZAKA_GUIDE, pos: [34.99753, 135.78106] },
+      { time: '15:30', title: 'PORTER EXCHANGE KYOTO', kind: 'shop', note: '포터 스탠드에서 도보 4분 · 고다이지 남문 거리 · 01.02 부터 평소 영업 10:00 – 19:00 (공식)', map: PORTER_KYOTO_MAP, guide: PORTER_KYOTO_GUIDE, pos: [34.99853, 135.78074] },
       { time: '16:00', title: '야사카 신사', kind: 'sight', note: '', map: GION_MAP, guide: GION_GUIDE, pos: [35.00360, 135.77826] },
       { time: '16:30', title: '기온 하나미코지', kind: 'sight', note: '메인 거리만 · 옆 골목은 출입 · 촬영 금지', map: HANAMIKOJI_MAP, guide: GION_GUIDE, pos: [35.0022, 135.7752] },
-      { time: '17:00', title: 'KUOE KYOTO 본점', kind: 'shop', note: '옵션 · 시계 매장 · 데라마치 산조 · 11:00 – 17:30 (18:00 표기도 있음) · 마지막 입장 17:30 · 화요일 휴무 · 연초 영업 미확인 · 075-286-7929', map: KUOE_MAP, guide: KUOE_GUIDE, pos: [35.0083, 135.7672] },
-      { time: '17:30', title: '석식', kind: 'food', note: '초밥 · 스기타마 · 예약 없이 방문 (17:00 – 17:30 도착) · 줄이 길면 Plan B', meal: 'dinner', map: SUGITAMA_MAP, guide: KYOTO_GUIDE, pos: [35.00392, 135.77064] },
+      { time: '17:00', title: '석식', kind: 'food', note: '초밥 · 스기타마 · 예약 없이 방문 (하나미코지에서 도보 9분) · 줄이 길면 Plan B', meal: 'dinner', map: SUGITAMA_MAP, guide: KYOTO_GUIDE, pos: [35.00392, 135.77064] },
       { time: '19:24', title: '교토가와라마치역 출발', kind: 'move', note: '한큐 → 사카이스지선 · 약 1시간', map: KAWARAMACHI_MAP, guide: KYOTO_MOVE_GUIDE, pos: [35.00400, 135.76935], route: route('京都河原町駅', '大阪メトロ日本橋駅') },
       { time: '20:30', title: '닛폰바시역 도착', kind: 'move', note: '', map: NIPPONBASHI_MAP, guide: KYOTO_MOVE_GUIDE, pos: [34.66712, 135.50668], far: true },
       { time: '21:00', title: '야식 · 도톤보리', kind: 'food', note: '', meal: 'night', map: DOTONBORI_MAP },
@@ -536,28 +536,26 @@ const DAYS = [
         guide: GION_GUIDE,
       },
       {
-        title: 'KUOE KYOTO 본점',
-        tag: '초안',
-        lines: [
-          '시계 매장 · 데라마치 산조',
-          '11:00 – 18:00 (17:30 표기도 있음) · 화요일 휴무',
-          '예약 불필요',
-          '01.03 영업 여부 확인 필요',
-        ],
-        map: KUOE_MAP,
-        guide: KUOE_GUIDE,
-      },
-      {
         title: 'PORTER EXCHANGE KYOTO',
         tag: '선택',
         lines: [
           '요시다 포터 직영 · 니넨자카 끝 고다이지 남문 거리',
           '산넨자카에서 야사카 신사 가는 길',
-          '10:00 – 19:00 (구글 지도) · 한정 PX TANKER',
-          '01.03 영업 여부 확인 필요',
+          '10:00 – 19:00 · 01.02 부터 평소 영업 (공식 인스타 12.29) · 한정 PX TANKER',
         ],
         map: PORTER_KYOTO_MAP,
         guide: PORTER_KYOTO_GUIDE,
+      },
+      {
+        title: '포터 스탠드 교토',
+        tag: '선택',
+        lines: [
+          '요시다 포터 직영 · 기요미즈자카 · 니오몬에서 도보 3분',
+          '10:00 – 19:00 · 01.02 부터 평소 영업 (공식 인스타 12.29)',
+          '포터 익스체인지까지 도보 4분',
+        ],
+        map: PORTER_STAND_KYOTO_MAP,
+        guide: KYOTO_GUIDE,
       },
       {
         title: '니시키 시장 · 상점가',
