@@ -75,7 +75,6 @@ const FERRIS_MAP = 'https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E4
 const KUROFUNE_MAP = 'https://maps.app.goo.gl/PuFcE52hLrw4FQUUA';
 const CHIBO_MAP = 'https://maps.google.com/?cid=11501133523050428879';
 const KUROMON_MAP = 'https://www.google.com/maps/search/?api=1&query=%E9%BB%92%E9%96%80%E5%B8%82%E5%A0%B4';
-const LEMON_MAP = 'https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%AE%BF%E7%84%BC%E8%82%89+%E7%89%9B%E3%81%9F%E3%82%93%E3%81%AE%E6%AA%B8%E6%AA%AC+%E5%A4%A7%E9%98%AA%E6%9C%AC%E5%BA%97';
 const TATEDACHI_MAP = 'https://www.google.com/maps/place/%EC%95%BC%ED%82%A4%ED%86%A0%EB%A6%AC+%EB%8B%A4%ED%85%8C%EB%8B%A4%EC%B9%98/data=!4m6!3m5!1s0x6000e783e98e0b29:0x6edb7e5f493ab96f!8m2!3d34.6663319!4d135.5049399!16s%2Fg%2F11s4rp39kw';
 const BEATCAFE_MAP = 'https://www.google.com/maps/place/BEAT+CAFE+MIXX/data=!4m6!3m5!1s0x6000e714bb2c4c11:0xbdabc7e616939ec0!8m2!3d34.6675741!4d135.502213!16s%2Fg%2F12qg6pp_y';
 const TAYUTAYU_MAP = 'https://www.google.com/maps/place/%EA%BC%AC%EC%B9%98%EA%B5%AC%EC%9D%B4+%EC%95%BC%ED%82%A4%EB%8F%88%EC%95%BC%ED%83%80%EC%9C%A0%ED%83%80%EC%9C%A0/data=!4m6!3m5!1s0x6000e76addf2768d:0x1c9d06f1f4b008ef!8m2!3d34.6668229!4d135.5043365!16s%2Fg%2F1tghd0lz';
@@ -143,7 +142,8 @@ const KAIYUKAN_MOVE_GUIDE = 'https://app.notion.com/p/41dcc46d5f53814c9918d3c59d
 const OSAKAKO_GUIDE = 'https://app.notion.com/p/41dcc46d5f538174a61ad94e3560285e';
 const KUROFUNE_GUIDE = 'https://app.notion.com/p/41dcc46d5f5381729e78d65cbda8605e';
 const CHIBO_GUIDE = 'https://app.notion.com/p/447cc46d5f53811ba8e1d184f91968a0';
-const LEMON_GUIDE = 'https://app.notion.com/p/41dcc46d5f5381c78c1ae061d5d9103a';
+const FUJIMOTO_MAP = 'https://maps.google.com/?cid=4164781394175385321';
+const FUJIMOTO_GUIDE = 'https://app.notion.com/p/447cc46d5f53819180cfe3c42db19103';
 const KYOTO_FOOD_GUIDE = 'https://app.notion.com/p/41dcc46d5f538193a9cac11c56cc0b2a';
 const KUOE_GUIDE = 'https://app.notion.com/p/41bcc46d5f538164945adecae9bd161c';
 const PORTER_KYOTO_GUIDE = 'https://app.notion.com/p/440cc46d5f53811fb52ce001ac24857e';
@@ -589,10 +589,10 @@ const DAYS = [
       { time: '11:15', title: '도다이지 대불전', kind: 'sight', note: '08:00 – 17:00 · 성인 800엔 · 현금만', map: TODAIJI_MAP, guide: TODAIJI_GUIDE, pos: [34.68899, 135.83982] },
       { time: '12:30', title: '중식', kind: 'food', note: '', meal: 'lunch' },
       { time: '13:30', title: '가스가타이샤', kind: 'sight', note: '일반 참배 무료 · 특별 참배 700엔 (16:00 까지)', map: KASUGA_MAP, guide: KASUGA_GUIDE, pos: [34.68140, 135.84830] },
-      { time: '15:00', title: '나라마치 산책 · 카페', kind: 'sight', note: '', map: NARAMACHI_MAP, guide: NARAMACHI_GUIDE, pos: [34.67800, 135.82950] },
-      { time: '17:30', title: '석식', kind: 'food', note: '', meal: 'dinner' },
-      { time: '19:00', title: '긴테쓰나라역 출발', kind: 'move', note: '쾌속급행 · 급행 · 약 40분 · 680엔', map: KINTETSU_NARA_MAP, guide: NARA_MOVE_GUIDE, pos: [34.68455, 135.82715], route: route('近鉄奈良駅', '近鉄日本橋駅') },
-      { time: '19:40', title: '긴테쓰닛폰바시역 도착', kind: 'move', note: '', map: KINTETSU_NIPPONBASHI_MAP, guide: NARA_MOVE_GUIDE, pos: [34.66710, 135.50595], far: true },
+      { time: '15:00', title: '나라마치 산책 · 카페', kind: 'sight', note: '17:15 쯤 마무리', map: NARAMACHI_MAP, guide: NARAMACHI_GUIDE, pos: [34.67800, 135.82950] },
+      { time: '17:30', title: '긴테쓰나라역 출발', kind: 'move', note: '쾌속급행 · 급행 · 약 40분 · 680엔', map: KINTETSU_NARA_MAP, guide: NARA_MOVE_GUIDE, pos: [34.68455, 135.82715], route: route('近鉄奈良駅', '近鉄日本橋駅') },
+      { time: '18:10', title: '긴테쓰닛폰바시역 도착', kind: 'move', note: '후지모토까지 도보 약 7분', map: KINTETSU_NIPPONBASHI_MAP, guide: NARA_MOVE_GUIDE, pos: [34.66710, 135.50595], far: true },
+      { time: '18:30', title: '석식', kind: 'food', note: '야키니쿠 · 후지모토 신사이바시점 · 예약 확정', meal: 'dinner', map: FUJIMOTO_MAP, guide: FUJIMOTO_GUIDE, pos: [34.66981, 135.50529] },
       { time: '21:00', title: '야식 · 난바', kind: 'food', note: '', meal: 'night' },
     ],
     meals: {
@@ -611,21 +611,21 @@ const DAYS = [
       ],
       dinner: [
         {
-          title: '우설 · 규탄노 레몬 오사카 본점',
-          tag: '후보',
+          title: '야키니쿠 · 후지모토 신사이바시점',
+          tag: '확정',
           lines: [
-            '긴테쓰닛폰바시역 5번 출구 도보 1분',
-            '점심 11:00 – 15:00 · 저녁 17:00 – 21:30',
-            '두꺼운 우설 구이 정식 3,280엔 (2024년 말 기준)',
-            '예약 필요 · TableCheck 또는 전화 06-6964-8265',
-            '01.01 – 01.03 휴무 → Day 1 에서 이동 · 01.04 예약 가능 (TableCheck)',
-            '나라 저녁 대신이면 17:30 쯤 나라에서 출발해야 함 · 예약 필요',
+            '18:30 · 3명 · 예약자 이1 (TableCheck)',
+            '스탠다드 코스 10품 × 3 · 1인 6,900엔 · 음료 무제한 (90분 주문 마감)',
+            '육회 · 상 우설 & 우설 뿌리 · 상 로스 · 갈비 · 살코기 · 내장 3종 · 밥',
+            '2시간제 · 15분 넘게 늦으면 취소될 수 있음 → 06-7633-8851',
+            '닛폰바시역 도보 5분 · 도톤보리 바로 북쪽',
           ],
-          map: LEMON_MAP,
-          guide: LEMON_GUIDE,
+          map: FUJIMOTO_MAP,
+          guide: FUJIMOTO_GUIDE,
         },
         {
           title: '이자카야 · 이치조 히가시무키점',
+          tag: '보류',
           lines: [
             '긴테쓰나라역 도보 2분',
             '해산물 · 야마토 식재료',
@@ -635,6 +635,7 @@ const DAYS = [
         },
         {
           title: '이자카야 · 츠노후리',
+          tag: '보류',
           lines: [
             '나라관광회관 지하 2층 · 긴테쓰나라역 도보 1분',
             '평일 17:00 – 익일 01:00 · 정기 휴무 없음 · 연초 영업 미확인',
