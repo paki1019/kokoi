@@ -86,6 +86,8 @@ const DARUMA_MAP = 'https://www.google.com/maps/search/?api=1&query=%E5%85%83%E7
 const JUHACHIBAN_MAP = 'https://www.google.com/maps/search/?api=1&query=%E3%81%9F%E3%81%93%E7%84%BC%E5%8D%81%E5%85%AB%E7%95%AA%20%E9%81%93%E9%A0%93%E5%A0%80%E5%BA%97';
 const TSURUTONTAN_MAP = 'https://www.google.com/maps/search/?api=1&query=%E3%81%A4%E3%82%8B%E3%81%A8%E3%82%93%E3%81%9F%E3%82%93%20%E5%AE%97%E5%8F%B3%E8%A1%9B%E9%96%80%E7%94%BA%E5%BA%97';
 const UNOTAKE_MAP = 'https://www.google.com/maps/search/?api=1&query=%E3%81%8B%E3%81%99%E3%81%86%E3%81%A9%E3%82%93%20%E3%81%86%E3%81%AE%E3%81%9F%E3%81%91%20%E8%A5%BF%E5%BF%83%E6%96%8E%E6%A9%8B';
+const WAKAKUSA_CURRY_MAP = 'https://www.google.com/maps/search/?api=1&query=%E8%8B%A5%E8%8D%89%E3%82%AB%E3%83%AC%E3%83%BC%E6%9C%AC%E8%88%97';
+const MENYA_K_MAP = 'https://www.google.com/maps/search/?api=1&query=%E9%BA%BA%E5%B1%8B+K+%E5%A5%88%E8%89%AF';
 const SHIZUKA_MAP = 'https://www.google.com/maps/search/?api=1&query=%E5%BF%97%E6%B4%A5%E9%A6%99%20%E5%85%AC%E5%9C%92%E5%BA%97%20%E5%A5%88%E8%89%AF';
 const ICHIJO_MAP = 'https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E6%9D%A1%20%E6%9D%B1%E5%90%91%E9%80%9A%E5%BA%97%20%E5%A5%88%E8%89%AF';
 const TSUNOFURI_MAP = 'https://www.google.com/maps/search/?api=1&query=%E3%81%A4%E3%81%AE%E3%81%B5%E3%82%8A%20%E5%A5%88%E8%89%AF';
@@ -108,10 +110,8 @@ const KAWARAMACHI_MAP = 'https://www.google.com/maps/search/?api=1&query=%E4%BA%
 const KIYOMIZUGOJO_MAP = 'https://www.google.com/maps/search/?api=1&query=%E4%BA%AC%E9%98%AA+%E6%B8%85%E6%B0%B4%E4%BA%94%E6%9D%A1%E9%A7%85';
 const SANNENZAKA_MAP = 'https://www.google.com/maps/search/?api=1&query=%E7%94%A3%E5%AF%A7%E5%9D%82+%E4%BA%8C%E5%B9%B4%E5%9D%82';
 const HANAMIKOJI_MAP = 'https://www.google.com/maps/search/?api=1&query=%E7%A5%87%E5%9C%92+%E8%8A%B1%E8%A6%8B%E5%B0%8F%E8%B7%AF%E9%80%9A';
-const MUGI_MAP = 'https://maps.app.goo.gl/4pXemKu3wT1LHmdU9';
 const IKKYU_MAP = 'https://maps.app.goo.gl/LWf8UqkQnHZgzcox8';
 const MUGE_MAP = 'https://maps.app.goo.gl/7Ebjk4hMobuUaQ2G8';
-const KUCHIBASHI_MAP = 'https://maps.app.goo.gl/y3uqXU2gqjtJRiHbA';
 const ONSEN_MAP = 'https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E7%84%B6%E6%B8%A9%E6%B3%89+%E6%B3%89%E5%B7%9E%E3%81%AE%E6%B9%AF+%E9%96%A2%E8%A5%BF%E7%A9%BA%E6%B8%AF';
 
 // 가이드 (Notion). 시내 이동: 간사이공항역 → 숙소
@@ -145,6 +145,11 @@ const CHIBO_GUIDE = 'https://app.notion.com/p/447cc46d5f53811ba8e1d184f91968a0';
 const FUJIMOTO_MAP = 'https://maps.google.com/?cid=4164781394175385321';
 const FUJIMOTO_GUIDE = 'https://app.notion.com/p/447cc46d5f53819180cfe3c42db19103';
 const KYOTO_FOOD_GUIDE = 'https://app.notion.com/p/41dcc46d5f538193a9cac11c56cc0b2a';
+const NIKUNI_MAP = 'https://maps.google.com/?cid=10581829155452246132';
+const NIKUNI_GUIDE = 'https://app.notion.com/p/447cc46d5f53819fbfc9e618fa692431';
+const SUGITAMA_MAP = 'https://www.google.com/maps/search/?api=1&query=%E9%AE%A8%E3%83%BB%E9%85%92%E3%83%BB%E8%82%B4+%E6%9D%89%E7%8E%89+%E4%BA%AC%E9%83%BD%E6%B2%B3%E5%8E%9F%E7%94%BA';
+const HISAGO_MAP = 'https://www.google.com/maps/search/?api=1&query=%E3%81%B2%E3%81%95%E3%81%94%E5%AF%BF%E3%81%97+%E6%B2%B3%E5%8E%9F%E7%94%BA%E6%9C%AC%E5%BA%97';
+const MORIMORI_MAP = 'https://www.google.com/maps/search/?api=1&query=%E3%82%82%E3%82%8A%E3%82%82%E3%82%8A%E5%AF%BF%E3%81%97+%E5%9B%9B%E6%9D%A1%E6%B2%B3%E5%8E%9F%E7%94%BA%E5%BA%97';
 const KUOE_GUIDE = 'https://app.notion.com/p/41bcc46d5f538164945adecae9bd161c';
 const PORTER_KYOTO_GUIDE = 'https://app.notion.com/p/440cc46d5f53811fb52ce001ac24857e';
 const POTR_NAMBA_GUIDE = 'https://app.notion.com/p/440cc46d5f53810580dedd1582653499';
@@ -384,8 +389,8 @@ const DAYS = [
       { time: '09:15', title: '한큐 아라시야마역 도착', kind: 'move', note: '', map: HANKYU_ARASHIYAMA_MAP, guide: KYOTO_MOVE_GUIDE, pos: [35.0102, 135.6820] },
       { time: '09:20', title: '도게츠교', kind: 'sight', note: '아라시야마', map: TOGETSU_MAP, guide: ARASHIYAMA_GUIDE, pos: [35.01287, 135.67776] },
       { time: '09:50', title: '텐류지 소겐치 정원', kind: 'sight', note: '08:30 – 17:00 · 정원 500엔', map: TENRYUJI_MAP, guide: TENRYUJI_GUIDE, pos: [35.01622, 135.67294] },
-      { time: '10:50', title: '대나무숲 (치쿠린)', kind: 'sight', note: '', map: CHIKURIN_MAP, guide: ARASHIYAMA_GUIDE, pos: [35.0170, 135.6717] },
-      { time: '12:00', title: '중식 · 아라시야마', kind: 'food', note: '', meal: 'lunch' },
+      { time: '10:50', title: '대나무숲 (치쿠린)', kind: 'sight', note: '11:30 쯤 출발 → 니쿠니까지 도보 약 22분', map: CHIKURIN_MAP, guide: ARASHIYAMA_GUIDE, pos: [35.0170, 135.6717] },
+      { time: '12:00', title: '중식', kind: 'food', note: '와규 덮밥 · 니쿠니 · 예약 확정 · 한큐 아라시야마역 도보 2분', meal: 'lunch', map: NIKUNI_MAP, guide: NIKUNI_GUIDE, pos: [35.01006, 135.68259] },
       { time: '13:00', title: '한큐 아라시야마역 출발', kind: 'move', note: '가쓰라 환승 · 약 20분 · 240엔', map: HANKYU_ARASHIYAMA_MAP, guide: KYOTO_MOVE_GUIDE, route: route('阪急嵐山駅', '京都河原町駅') },
       { time: '13:20', title: '교토가와라마치역 도착', kind: 'move', note: '', map: KAWARAMACHI_MAP, guide: KYOTO_MOVE_GUIDE, pos: [35.00376, 135.76961] },
       { time: '13:30', title: '가와라마치에서 시버스 탑승', kind: 'move', note: '기요미즈데라 방향 · 207 · 84 · 46 · 205 등', map: KAWARAMACHI_MAP, guide: KYOTO_MOVE_GUIDE, route: route('京都河原町駅', '清水寺') },
@@ -394,7 +399,7 @@ const DAYS = [
       { time: '16:00', title: '야사카 신사', kind: 'sight', note: '', map: GION_MAP, guide: GION_GUIDE, pos: [35.00360, 135.77826] },
       { time: '16:30', title: '기온 하나미코지', kind: 'sight', note: '메인 거리만 · 옆 골목은 출입 · 촬영 금지', map: HANAMIKOJI_MAP, guide: GION_GUIDE, pos: [35.0022, 135.7752] },
       { time: '17:00', title: 'KUOE KYOTO 본점', kind: 'shop', note: '옵션 · 시계 매장 · 데라마치 산조 · 11:00 – 17:30 (18:00 표기도 있음) · 마지막 입장 17:30 · 화요일 휴무 · 연초 영업 미확인 · 075-286-7929', map: KUOE_MAP, guide: KUOE_GUIDE, pos: [35.0083, 135.7672] },
-      { time: '17:30', title: '가와라마치 · 니시키 시장 · 석식', kind: 'food', note: '연초 휴무 점포 많을 수 있음', meal: 'dinner', map: NISHIKI_MAP, pos: [35.00502, 135.76557] },
+      { time: '17:30', title: '석식', kind: 'food', note: '초밥 · 스기타마 · 예약 없이 방문 (17:00 – 17:30 도착) · 줄이 길면 Plan B', meal: 'dinner', map: SUGITAMA_MAP, guide: KYOTO_GUIDE, pos: [35.00392, 135.77064] },
       { time: '19:24', title: '교토가와라마치역 출발', kind: 'move', note: '한큐 → 사카이스지선 · 약 1시간', map: KAWARAMACHI_MAP, guide: KYOTO_MOVE_GUIDE, pos: [35.00400, 135.76935], route: route('京都河原町駅', '大阪メトロ日本橋駅') },
       { time: '20:30', title: '닛폰바시역 도착', kind: 'move', note: '', map: NIPPONBASHI_MAP, guide: KYOTO_MOVE_GUIDE, pos: [34.66712, 135.50668], far: true },
       { time: '21:00', title: '야식 · 도톤보리', kind: 'food', note: '', meal: 'night', map: DOTONBORI_MAP },
@@ -402,27 +407,50 @@ const DAYS = [
     meals: {
       lunch: [
         {
-          title: '라멘 · 무기노 요아케',
+          title: '와규 덮밥 · 니쿠니',
+          tag: '확정',
           lines: [
-            '가리비 · 산초 라멘 · 미슐랭 빕 구르망',
-            '한큐 니시쿄고쿠역 근처 · 아라시야마에서 가와라마치 가는 길',
-            '일요일 10:30 – 14:00 · 좌석 8석',
+            '12:00 · 3명 · 예약자 이1 (TableCheck) · 좌석만 예약',
+            '1인 약 2,500엔 · 메뉴는 당일 선택',
+            '24시간 이내 무단 취소 1인 2,500엔 · 15분 넘게 늦으면 취소될 수 있음 → 080-3837-6943',
+            '치쿠린에서 도보 약 22분 · 한큐 아라시야마역 도보 2분',
           ],
-          map: MUGI_MAP,
-          guide: KYOTO_FOOD_GUIDE,
+          map: NIKUNI_MAP,
+          guide: NIKUNI_GUIDE,
         },
       ],
       dinner: [
         {
-          title: '야키토리 · 구치바시 모단',
+          title: '초밥 · 스기타마 교토 가와라마치',
+          tag: '결정',
           lines: [
-            '야키토리 코스 6,000엔',
-            '18:00 – 24:00 · 최종 입점 22:00 · 수 목 휴무',
-            '예약이 어려움 · 한 달 전 전화 예약 075-352-0633',
-            '코스를 먹으면 19:24 복귀는 못 맞춤',
+            '시조 다리 서쪽 KCS 빌딩 지하 1층 · 한큐 교토가와라마치역 1A 출구 앞',
+            '01.01 – 01.03 은 전화 예약만 → 예약 없이 17:00 – 17:30 도착 · 67석',
+            '저녁 1인 2,000엔대 · 붐비면 2시간 · 075-256-8691',
+            '하나미코지에서 도보 약 9분 · 역까지 1분',
           ],
-          map: KUCHIBASHI_MAP,
-          guide: KYOTO_FOOD_GUIDE,
+          map: SUGITAMA_MAP,
+          guide: KYOTO_GUIDE,
+        },
+        {
+          title: '초밥 · 히사고 스시 가와라마치 본점',
+          tag: 'Plan B',
+          lines: [
+            '스기타마 줄이 길면 · 가와라마치역 120m',
+            '일요일 10:00 – 19:00 → 18:00 전에 입장 · 연초 영업 미확인',
+          ],
+          map: HISAGO_MAP,
+          guide: KYOTO_GUIDE,
+        },
+        {
+          title: '회전초밥 · 모리모리 스시 시조가와라마치점',
+          tag: 'Plan B',
+          lines: [
+            '마지막 대안 · 가와라마치역 98m',
+            '영업시간 · 연초 영업 미확인',
+          ],
+          map: MORIMORI_MAP,
+          guide: KYOTO_GUIDE,
         },
       ],
       night: [
@@ -584,11 +612,11 @@ const DAYS = [
       { time: '09:00', title: '숙소 출발', kind: 'stay', note: '' },
       { time: '09:15', title: '긴테쓰닛폰바시역 출발', kind: 'move', note: '쾌속급행 · 급행 · 환승 없음 · 약 40분 · 680엔', map: KINTETSU_NIPPONBASHI_MAP, guide: NARA_MOVE_GUIDE, pos: [34.66691, 135.50570], far: true, route: route('近鉄日本橋駅', '近鉄奈良駅') },
       { time: '09:55', title: '긴테쓰나라역 도착', kind: 'move', note: '', map: KINTETSU_NARA_MAP, guide: NARA_MOVE_GUIDE, pos: [34.68435, 135.82690] },
-      { time: '10:00', title: '나라공원 · 사슴', kind: 'sight', note: '', map: NARA_PARK_MAP, guide: NARA_PARK_GUIDE, pos: [34.68380, 135.83650] },
-      { time: '10:30', title: '고후쿠지', kind: 'sight', note: '경내 무료 · 오층탑 수리 중', map: KOFUKUJI_MAP, guide: KOFUKUJI_GUIDE, pos: [34.68297, 135.83187] },
-      { time: '11:15', title: '도다이지 대불전', kind: 'sight', note: '08:00 – 17:00 · 성인 800엔 · 현금만', map: TODAIJI_MAP, guide: TODAIJI_GUIDE, pos: [34.68899, 135.83982] },
-      { time: '12:30', title: '중식', kind: 'food', note: '', meal: 'lunch' },
-      { time: '13:30', title: '가스가타이샤', kind: 'sight', note: '일반 참배 무료 · 특별 참배 700엔 (16:00 까지)', map: KASUGA_MAP, guide: KASUGA_GUIDE, pos: [34.68140, 135.84830] },
+      { time: '10:00', title: '고후쿠지', kind: 'sight', note: '역에서 도보 5분 · 경내 무료 · 오층탑 수리 중 · 10:45 출발', map: KOFUKUJI_MAP, guide: KOFUKUJI_GUIDE, pos: [34.68297, 135.83187] },
+      { time: '11:00', title: '중식', kind: 'food', note: '가마메시 · 시즈카 공원점 · 예약 불가 → 개점 시각 도착 · 고후쿠지에서 도보 12분 · 줄이 길면 Plan B', meal: 'lunch', map: SHIZUKA_MAP, guide: NARA_GUIDE, pos: [34.68435, 135.83694] },
+      { time: '12:00', title: '나라공원 · 사슴', kind: 'sight', note: '시즈카 → 도다이지 가는 길', map: NARA_PARK_MAP, guide: NARA_PARK_GUIDE, pos: [34.68380, 135.83650] },
+      { time: '12:30', title: '도다이지 대불전', kind: 'sight', note: '08:00 – 17:00 · 성인 800엔 · 현금만', map: TODAIJI_MAP, guide: TODAIJI_GUIDE, pos: [34.68899, 135.83982] },
+      { time: '13:45', title: '가스가타이샤', kind: 'sight', note: '일반 참배 무료 · 특별 참배 700엔 (16:00 까지)', map: KASUGA_MAP, guide: KASUGA_GUIDE, pos: [34.68140, 135.84830] },
       { time: '15:00', title: '나라마치 산책 · 카페', kind: 'sight', note: '17:15 쯤 마무리', map: NARAMACHI_MAP, guide: NARAMACHI_GUIDE, pos: [34.67800, 135.82950] },
       { time: '17:30', title: '긴테쓰나라역 출발', kind: 'move', note: '쾌속급행 · 급행 · 약 40분 · 680엔', map: KINTETSU_NARA_MAP, guide: NARA_MOVE_GUIDE, pos: [34.68455, 135.82715], route: route('近鉄奈良駅', '近鉄日本橋駅') },
       { time: '18:10', title: '긴테쓰닛폰바시역 도착', kind: 'move', note: '후지모토까지 도보 약 7분', map: KINTETSU_NIPPONBASHI_MAP, guide: NARA_MOVE_GUIDE, pos: [34.66710, 135.50595], far: true },
@@ -599,14 +627,35 @@ const DAYS = [
       lunch: [
         {
           title: '가마메시 · 시즈카 공원점',
-          tag: '1순위',
+          tag: '결정',
           lines: [
-            '나라국립박물관 북쪽 · 도다이지에서 가까움',
+            '나라국립박물관 북쪽 · 도다이지에서 도보 7분',
             '주문 후 솥마다 직화로 짓는 가마메시',
-            '평일 11:00 – 15:00 (주문 마감) · 화요일 · 월 1회 부정기 휴무',
-            '01.03 부터 영업 (공식 공지) · 점심 전부터 줄',
+            '가게 안 식사 예약 안 받음 → 11:00 개점 시각 도착 · 점심 전부터 줄',
+            '평일 11:00 – 15:00 (주문 마감) · 화요일 · 월 1회 부정기 휴무 · 01.03 부터 영업 (공식 공지)',
           ],
           map: SHIZUKA_MAP,
+          guide: NARA_GUIDE,
+        },
+        {
+          title: '카레 · 와카쿠사 카레 본점',
+          tag: 'Plan B',
+          lines: [
+            '시즈카 줄이 길면 · 고후쿠지 남쪽',
+            '월요일 11:30 – 20:00 · 연초 영업 미확인',
+          ],
+          map: WAKAKUSA_CURRY_MAP,
+          guide: NARA_GUIDE,
+        },
+        {
+          title: '라멘 · 멘야 K',
+          tag: 'Plan B',
+          lines: [
+            '와카쿠사 카레 바로 근처',
+            '월요일 11:00 – 14:00 · 수요일 휴무 · 연초 영업 미확인',
+          ],
+          map: MENYA_K_MAP,
+          guide: NARA_GUIDE,
         },
       ],
       dinner: [
