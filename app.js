@@ -3,7 +3,7 @@
 // 탭 id → 모드 (before: 준비, trip: 여행, guide: 가이드). 날짜별 탭(day1 …)은 renderDays 가 추가한다
 const TABS = {
   packing: 'before', depart: 'before', return: 'before',
-  'g-wallet': 'guide', 'g-vjw': 'guide', 'g-cash': 'guide', 'g-icoca': 'guide', stay: 'guide',
+  'g-wallet': 'guide', 'g-vjw': 'guide', 'g-cash': 'guide', 'g-icoca': 'guide', 'g-taxfree': 'guide', stay: 'guide',
 };
 const STORAGE_KEY = 'kokoi.packing';
 

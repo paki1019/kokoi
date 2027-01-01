@@ -154,6 +154,10 @@ const HISAGO_MAP = 'https://www.google.com/maps/search/?api=1&query=%E3%81%B2%E3
 const MORIMORI_MAP = 'https://www.google.com/maps/search/?api=1&query=%E3%82%82%E3%82%8A%E3%82%82%E3%82%8A%E5%AF%BF%E3%81%97+%E5%9B%9B%E6%9D%A1%E6%B2%B3%E5%8E%9F%E7%94%BA%E5%BA%97';
 const MARUZEN_KYOTO_MAP = 'https://maps.google.com/?cid=14650833290665026539';
 const MARUZEN_KYOTO_GUIDE = 'https://app.notion.com/p/448cc46d5f53816bb77ac9b06f8af1a2';
+const SHICHIMIYA_MAP = 'https://maps.google.com/?cid=12984312019179310890';
+const YOJIYA_SANNENZAKA_MAP = 'https://maps.google.com/?cid=11263022309713546133';
+const KYOTO_TSUTAYA_MAP = 'https://maps.google.com/?cid=4970688038666351612';
+const NINTENDO_KYOTO_MAP = 'https://maps.google.com/?cid=10485567954923285134';
 const PORTER_KYOTO_GUIDE = 'https://app.notion.com/p/440cc46d5f53811fb52ce001ac24857e';
 const POTR_NAMBA_GUIDE = 'https://app.notion.com/p/440cc46d5f53810580dedd1582653499';
 const ANIMATE_GUIDE = 'https://app.notion.com/p/440cc46d5f53810081f2d2ebdbdb62d2';
@@ -563,6 +567,57 @@ const DAYS = [
           '포터 익스체인지까지 도보 4분',
         ],
         map: PORTER_STAND_KYOTO_MAP,
+        guide: KYOTO_GUIDE,
+      },
+      {
+        title: '시치미 · 시치미야 본점',
+        tag: '선택',
+        lines: [
+          '기요미즈자카 · 시치미 (일곱 가지 향신료)',
+          '평소 09:00 – 18:00 · 6/30 만 휴무 · 연초 공지는 못 봄',
+        ],
+        map: SHICHIMIYA_MAP,
+        guide: KYOTO_GUIDE,
+      },
+      {
+        title: '기름종이 · 요지야 산넨자카점',
+        tag: '선택',
+        lines: [
+          '산넨자카 · 기름종이 · 핸드크림',
+          '평소 09:00 – 18:00 · 무휴 · 연초 공지는 못 봄',
+        ],
+        map: YOJIYA_SANNENZAKA_MAP,
+        guide: KYOTO_GUIDE,
+      },
+      {
+        title: '마루젠 교토 본점',
+        tag: '선택',
+        lines: [
+          '만년필 · 문구 · 교토 BAL 지하 1 – 2층',
+          '01.03 11:00 – 20:00 (공식) · 면세 가능',
+          '스기타마에서 도보 6분 · 교토가와라마치역까지 도보 4분',
+        ],
+        map: MARUZEN_KYOTO_MAP,
+        guide: MARUZEN_KYOTO_GUIDE,
+      },
+      {
+        title: '교토 츠타야 서점',
+        tag: '선택',
+        lines: [
+          '다카시마야 S.C. T8 5 – 6층 · 만년필 · 잉크 · 공예품',
+          '01.03 10:30 – 20:00 (T8 기준) · 새해 첫 영업일 · 겨울 세일 시작이라 혼잡',
+        ],
+        map: KYOTO_TSUTAYA_MAP,
+        guide: MARUZEN_KYOTO_GUIDE,
+      },
+      {
+        title: 'Nintendo KYOTO',
+        tag: '선택',
+        lines: [
+          '다카시마야 S.C. T8 7층 · 닌텐도 공식 굿즈',
+          '01.03 영업은 T8 과 같을 것으로 추정 · 붐비면 정리권 입장 (일찍 끝날 수 있음)',
+        ],
+        map: NINTENDO_KYOTO_MAP,
         guide: KYOTO_GUIDE,
       },
       {
