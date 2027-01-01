@@ -22,7 +22,7 @@ const PACKING = [
       { id: 'vjw', label: 'Visit Japan Web 등록 · QR 캡처 (출발 3일 전)', guide: '#g-vjw' },
       { id: 'stay-mail', label: '숙소 출입문 비밀번호 수신 확인 (출발 2일 전, 예약자)' },
       { id: 'flight-check', label: '오는 편 편명 · 시간 확인 (12.31, 예약 메일)' },
-      { id: 'checkin', label: '온라인 체크인 (출발 하루 전, 항공사 앱)' },
+      { id: 'checkin', label: '체크인: 코1 · 이1 피치는 온라인 불가 → 공항 카운터 · 코2 티웨이는 앱 확인 (출발 하루 전)' },
     ],
   },
   {
@@ -182,7 +182,7 @@ const DAYS = [
     guide: DAY1_GUIDE,
     items: [
       { time: '04:30', title: '군자역 공항버스 탑승', kind: 'move', note: '공항리무진 6013 · 7번 출구 파리바게뜨 앞 · 04:30 또는 04:40 · 17,000원 · 교통카드 · 현금 · 기사님께 "제1터미널"', who: ['코1', '이1'], map: 'https://www.google.com/maps/search/?api=1&query=%EA%B5%B0%EC%9E%90%EC%97%AD+7%EB%B2%88%EC%B6%9C%EA%B5%AC', guide: DAY1_GUIDE },
-      { time: '07:30', title: '인천 T1 출발', kind: 'flight', note: '피치 MM712 · 제1터미널 3층 · 체크인 05:00 – 06:40 (마감 후 불가) · 탑승구 07:00 까지', who: ['코1', '이1'] },
+      { time: '07:30', title: '인천 T1 출발', kind: 'flight', note: '피치 MM712 · 제1터미널 3층 카운터에서 체크인 (온라인 체크인 불가 · 여행사 예약) · 05:00 – 06:40 (마감 후 불가) · 여권 · 예약번호 · 탑승구 07:00 까지', who: ['코1', '이1'] },
       { time: '08:00', title: '대구 출발', kind: 'flight', note: 'TW509', who: ['코2'] },
       { time: '09:15', title: '간사이 T2 도착 · 입국', kind: 'flight', note: 'Visit Japan Web QR · 입국 후 셔틀로 공항역 (7 – 9분)', who: ['코1', '이1'], guide: '#g-vjw' },
       { time: '09:30', title: '간사이 T1 도착 · 입국', kind: 'flight', note: 'Visit Japan Web QR · 입국 후 걸어서 공항역 (2층 직결)', who: ['코2'], guide: '#g-vjw' },
@@ -852,7 +852,7 @@ const DAYS = [
       { time: '17:00', title: '간사이공항역 도착', kind: 'move', note: 'JR 3 · 4번선', map: MEET_MAP, guide: RINKU_GUIDE, pos: [34.43580, 135.24354], far: true },
       { time: '17:00', title: '개찰구 앞 해산', kind: 'meet', note: 'JR 개찰구 (난카이 개찰구 바로 옆) · 코2 는 걸어서 T1 · 코1 이1 은 에어로플라자 1층 셔틀로 T2 (7 – 9분) → 17:20 카운터 오픈', map: MEET_MAP },
       { time: '19:20', title: '간사이 T1 출발', kind: 'flight', note: 'TW314', who: ['코2'] },
-      { time: '19:50', title: '간사이 T2 출발', kind: 'flight', note: '피치 · T2 국제선 1층 카운터 · 체크인 17:20 – 19:00 (마감 후 불가) · 탑승구 19:20 까지', who: ['코1', '이1'] },
+      { time: '19:50', title: '간사이 T2 출발', kind: 'flight', note: '피치 · T2 국제선 1층 카운터에서 체크인 (온라인 체크인 불가) · 17:20 – 19:00 (마감 후 불가) · 탑승구 19:20 까지', who: ['코1', '이1'] },
       { time: '20:55', title: '대구 도착', kind: 'flight', note: '', who: ['코2'] },
       { time: '21:50', title: '인천 도착', kind: 'flight', note: '', who: ['코1', '이1'] },
     ],
