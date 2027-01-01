@@ -152,6 +152,8 @@ const BOOKING_GUIDE = 'https://app.notion.com/p/447cc46d5f5381c0909fe9c1864ae713
 const SUGITAMA_MAP = 'https://www.google.com/maps/search/?api=1&query=%E9%AE%A8%E3%83%BB%E9%85%92%E3%83%BB%E8%82%B4+%E6%9D%89%E7%8E%89+%E4%BA%AC%E9%83%BD%E6%B2%B3%E5%8E%9F%E7%94%BA';
 const HISAGO_MAP = 'https://www.google.com/maps/search/?api=1&query=%E3%81%B2%E3%81%95%E3%81%94%E5%AF%BF%E3%81%97+%E6%B2%B3%E5%8E%9F%E7%94%BA%E6%9C%AC%E5%BA%97';
 const MORIMORI_MAP = 'https://www.google.com/maps/search/?api=1&query=%E3%82%82%E3%82%8A%E3%82%82%E3%82%8A%E5%AF%BF%E3%81%97+%E5%9B%9B%E6%9D%A1%E6%B2%B3%E5%8E%9F%E7%94%BA%E5%BA%97';
+const MARUZEN_KYOTO_MAP = 'https://maps.google.com/?cid=14650833290665026539';
+const MARUZEN_KYOTO_GUIDE = 'https://app.notion.com/p/448cc46d5f53816bb77ac9b06f8af1a2';
 const PORTER_KYOTO_GUIDE = 'https://app.notion.com/p/440cc46d5f53811fb52ce001ac24857e';
 const POTR_NAMBA_GUIDE = 'https://app.notion.com/p/440cc46d5f53810580dedd1582653499';
 const ANIMATE_GUIDE = 'https://app.notion.com/p/440cc46d5f53810081f2d2ebdbdb62d2';
@@ -189,7 +191,7 @@ const DAYS = [
       { time: '12:30', title: '중식', kind: 'food', note: '장어 덮밥 · Kurofune 예약 확정', meal: 'lunch', map: KUROFUNE_MAP, guide: KUROFUNE_GUIDE, book: BOOKING_GUIDE, pos: [34.66789, 135.50359] },
       { time: '13:20', title: '닛폰바시역 출발', kind: 'move', note: '사카이스지선 → 주오선 (사카이스지혼마치 환승) · 약 25분 · 290엔', map: NIPPONBASHI_MAP, guide: KAIYUKAN_MOVE_GUIDE, pos: [34.6669, 135.5064], route: route('大阪メトロ日本橋駅', '大阪港駅') },
       { time: '13:45', title: '오사카코역 도착', kind: 'move', note: '가이유칸까지 도보 약 5분', map: OSAKAKO_MAP, guide: KAIYUKAN_MOVE_GUIDE, pos: [34.65348, 135.43379] },
-      { time: '14:15', title: '가이유칸 (오사카 수족관)', kind: 'sight', note: 'e티켓 14:15 입장 (15분 단위) · 16:00 쯤 관람 마무리 · 01.02 08:30 – 20:00 · 성인 3,200엔 · 재입관 불가', map: KAIYUKAN_MAP, guide: KAIYUKAN_GUIDE, pos: [34.65516, 135.42939] },
+      { time: '14:15', title: '가이유칸 (오사카 수족관)', kind: 'sight', note: 'e티켓 구매 완료 · 14:15 – 14:30 입장 · 16:00 쯤 관람 마무리 · 01.02 08:30 – 20:00 · 성인 3,200엔 · 재입관 불가', map: KAIYUKAN_MAP, guide: KAIYUKAN_GUIDE, pos: [34.65516, 135.42939] },
       { time: '16:30', title: '오사카코역 출발', kind: 'move', note: '주오선 → 사카이스지선 · 약 25분 · 290엔', map: OSAKAKO_MAP, guide: KAIYUKAN_MOVE_GUIDE, pos: [34.6537, 135.4341], route: route('大阪港駅', '大阪メトロ日本橋駅') },
       { time: '16:55', title: '닛폰바시역 도착', kind: 'move', note: '', map: NIPPONBASHI_MAP, guide: KAIYUKAN_MOVE_GUIDE, pos: [34.66712, 135.50668] },
       { time: '17:15', title: '숙소 체크인', kind: 'stay', note: 'BON 콘도 난바 니혼바시', map: STAY_MAP, guide: '#stay', pos: [34.66824, 135.5074] },
@@ -295,7 +297,7 @@ const DAYS = [
           '10:00 – 20:00 · 입장은 폐관 1시간 전까지',
           '성인 2,700엔 안팎 · 날짜별 변동 요금',
           '관람 2 – 3시간',
-          '01.02 08:30 – 20:00 · 성인 3,200엔 (공식 요금 달력) · e티켓 14:15 입장',
+          '01.02 08:30 – 20:00 · 성인 3,200엔 (공식 요금 달력) · e티켓 구매 완료 (14:15 – 14:30 입장 · Webket 에서 QR)',
         ],
         map: KAIYUKAN_MAP,
         guide: KAIYUKAN_GUIDE,
@@ -398,12 +400,13 @@ const DAYS = [
       { time: '13:20', title: '교토가와라마치역 도착', kind: 'move', note: '', map: KAWARAMACHI_MAP, guide: KYOTO_MOVE_GUIDE, pos: [35.00376, 135.76961] },
       { time: '13:30', title: '가와라마치에서 시버스 탑승', kind: 'move', note: '기요미즈데라 방향 · 207 · 84 · 46 · 205 등 · 정월이라 만원일 수 있음 · 옵션: 택시 약 10분 · 3명 1인 400 – 600엔 (추정) · 뒷문은 자동 · 고조자카 부근 하차 가능', map: KAWARAMACHI_MAP, guide: KYOTO_MOVE_GUIDE, route: route('京都河原町駅', '清水寺') },
       { time: '14:00', title: '기요미즈데라', kind: 'sight', note: '06:00 – 18:00 · 성인 500엔', map: KIYOMIZU_MAP, guide: KIYOMIZU_GUIDE, pos: [34.99430, 135.78444] },
-      { time: '15:00', title: '포터 스탠드 교토', kind: 'shop', note: '니오몬에서 도보 3분 · 01.02 부터 평소 영업 10:00 – 19:00 (공식)', map: PORTER_STAND_KYOTO_MAP, guide: KYOTO_GUIDE, pos: [34.99639, 135.78094] },
+      { time: '15:00', title: '포터 스탠드 교토', kind: 'shop', note: '니오몬에서 도보 3분 · 01.02 부터 평소 영업 · 10:00 – 18:00 (공식 사이트)', map: PORTER_STAND_KYOTO_MAP, guide: KYOTO_GUIDE, pos: [34.99639, 135.78094] },
       { time: '15:15', title: '산넨자카 · 니넨자카', kind: 'sight', note: '내리막 도보', map: SANNENZAKA_MAP, guide: SANNENZAKA_GUIDE, pos: [34.99753, 135.78106] },
-      { time: '15:30', title: 'PORTER EXCHANGE KYOTO', kind: 'shop', note: '포터 스탠드에서 도보 4분 · 고다이지 남문 거리 · 01.02 부터 평소 영업 10:00 – 19:00 (공식)', map: PORTER_KYOTO_MAP, guide: PORTER_KYOTO_GUIDE, pos: [34.99853, 135.78074] },
+      { time: '15:30', title: 'PORTER EXCHANGE KYOTO', kind: 'shop', note: '포터 스탠드에서 도보 4분 · 고다이지 남문 거리 · 01.02 부터 평소 영업 · 10:00 – 18:00 (공식 사이트)', map: PORTER_KYOTO_MAP, guide: PORTER_KYOTO_GUIDE, pos: [34.99853, 135.78074] },
       { time: '16:00', title: '야사카 신사', kind: 'sight', note: '', map: GION_MAP, guide: GION_GUIDE, pos: [35.00360, 135.77826] },
       { time: '16:30', title: '기온 하나미코지', kind: 'sight', note: '메인 거리만 · 옆 골목은 출입 · 촬영 금지', map: HANAMIKOJI_MAP, guide: GION_GUIDE, pos: [35.0022, 135.7752] },
       { time: '17:00', title: '석식', kind: 'food', note: '초밥 · 스기타마 · 예약 없이 방문 (하나미코지에서 도보 9분) · 줄이 길면 Plan B', meal: 'dinner', map: SUGITAMA_MAP, guide: KYOTO_GUIDE, pos: [35.00392, 135.77064] },
+      { time: '18:30', title: '마루젠 교토 본점', kind: 'shop', note: '만년필 · 문구 · 교토 BAL 지하 1 – 2층 · 01.03 11:00 – 20:00 (공식) · 스기타마에서 도보 6분 · 역까지 도보 4분', map: MARUZEN_KYOTO_MAP, guide: MARUZEN_KYOTO_GUIDE, pos: [35.00696, 135.76947] },
       { time: '19:24', title: '교토가와라마치역 출발', kind: 'move', note: '한큐 → 사카이스지선 · 약 1시간', map: KAWARAMACHI_MAP, guide: KYOTO_MOVE_GUIDE, pos: [35.00400, 135.76935], route: route('京都河原町駅', '大阪メトロ日本橋駅') },
       { time: '20:30', title: '닛폰바시역 도착', kind: 'move', note: '', map: NIPPONBASHI_MAP, guide: KYOTO_MOVE_GUIDE, pos: [34.66712, 135.50668], far: true },
       { time: '21:00', title: '야식 · 도톤보리', kind: 'food', note: '', meal: 'night', map: DOTONBORI_MAP },
@@ -546,7 +549,7 @@ const DAYS = [
         lines: [
           '요시다 포터 직영 · 니넨자카 끝 고다이지 남문 거리',
           '산넨자카에서 야사카 신사 가는 길',
-          '10:00 – 19:00 · 01.02 부터 평소 영업 (공식 인스타 12.29) · 한정 PX TANKER',
+          '10:00 – 18:00 (공식 사이트) · 01.02 부터 평소 영업 (공식 인스타 12.29) · 한정 PX TANKER',
         ],
         map: PORTER_KYOTO_MAP,
         guide: PORTER_KYOTO_GUIDE,
@@ -556,7 +559,7 @@ const DAYS = [
         tag: '선택',
         lines: [
           '요시다 포터 직영 · 기요미즈자카 · 니오몬에서 도보 3분',
-          '10:00 – 19:00 · 01.02 부터 평소 영업 (공식 인스타 12.29)',
+          '10:00 – 18:00 (공식 사이트) · 01.02 부터 평소 영업 (공식 인스타 12.29)',
           '포터 익스체인지까지 도보 4분',
         ],
         map: PORTER_STAND_KYOTO_MAP,
